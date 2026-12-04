@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "2026 Business Software AI & MCP Readiness Index"
+message: "If you cite this dataset, vertical scorecards, or findings in research, journalism, or engineering reports, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Lancaster Agentic LLC"
+    website: "https://universalmcp.app"
+    city: "Sarasota"
+    region: "FL"
+    country: "US"
+repository-code: "https://github.com/LancasterAgentic/business-software-ai-readiness-index"
+url: "https://universalmcp.app"
+version: "2026.12"
+date-released: "2026-12-04"
+license: MIT
+keywords:
+  - model-context-protocol
+  - mcp
+  - b2b-software
+  - openapi
+  - ai-readiness
+  - saas-census
+  - oauth2
+  - api-ecosystem
+abstract: >-
+  An open empirical census of 506,250 crawled B2B software vendor domains and
+  167,204 clean deduplicated active business software programs measuring native
+  Model Context Protocol (MCP) adoption, machine-readable OpenAPI specification
+  availability, public REST API coverage, authentication mechanisms (OAuth 2.0,
+  API Key, Direct DB, Closed/Concierge), 20 canonical industry vertical
+  scorecards, demand popularity tiers, and global language readiness divides.

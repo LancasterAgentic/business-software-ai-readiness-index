@@ -1,0 +1,3946 @@
+{
+  "study_title": "2026 State of Business Software AI & MCP Readiness",
+  "generated_at_utc": "2026-12-04T14:19:57Z",
+  "universe_totals": {
+    "verified_discovered_vendors_sqlite": 506250,
+    "crawled_vendor_domains": 506250,
+    "raw_stage6_master_products": 395200,
+    "clean_deduped_software_catalog": 167204,
+    "unique_catalog_domains": 167145,
+    "bespoke_profiles_completed": 155896,
+    "bespoke_profiles_uploaded_r2": 155896,
+    "stage3_api_specs_probed": 157713,
+    "stage3b_api_manifests_extracted": 130790,
+    "verified_b2b_clients": 97738,
+    "canonical_categories": 20
+  },
+  "headline_catalog_readiness": {
+    "total": 167204,
+    "bespoke_done": 143340,
+    "bespoke_r2": 143340,
+    "native_official_mcp": 11979,
+    "native_official_mcp_pct": 7.16,
+    "any_mcp_signal": 12081,
+    "any_mcp_signal_pct": 7.23,
+    "openapi_spec": 5072,
+    "openapi_spec_pct": 3.03,
+    "public_rest_api": 61980,
+    "public_rest_api_pct": 37.07,
+    "closed_or_concierge": 105224,
+    "closed_or_concierge_pct": 62.93,
+    "waterfall": {
+      "native_mcp": 11979,
+      "native_mcp_pct": 7.16,
+      "openapi_no_mcp": 2823,
+      "openapi_no_mcp_pct": 1.69,
+      "public_api_no_openapi": 48291,
+      "public_api_no_openapi_pct": 28.88,
+      "closed_concierge": 104111,
+      "closed_concierge_pct": 62.27
+    },
+    "auth": {
+      "oauth2": 17872,
+      "oauth2_pct": 10.69,
+      "api_key": 36203,
+      "api_key_pct": 21.65,
+      "bearer_token": 0,
+      "bearer_token_pct": 0.0,
+      "basic_other": 25,
+      "basic_other_pct": 0.01,
+      "none_or_closed": 113104,
+      "none_or_closed_pct": 67.64
+    },
+    "legacy_signals": {
+      "onprem_db": 15553,
+      "onprem_db_pct": 9.3,
+      "desktop": 2827,
+      "desktop_pct": 1.69
+    },
+    "raw_catalog_modes": {
+      "openapi": 2830,
+      "rest": 51858,
+      "concierge": 109637,
+      "byo": 2879
+    },
+    "raw_catalog_auths": {
+      "oauth2": 4819,
+      "db_direct": 8140,
+      "api_key": 46306,
+      "concierge": 107911,
+      "basic": 28
+    }
+  },
+  "us_vs_international": {
+    "US": {
+      "total": 112466,
+      "bespoke_done": 99377,
+      "bespoke_r2": 99377,
+      "native_official_mcp": 9468,
+      "native_official_mcp_pct": 8.42,
+      "any_mcp_signal": 9554,
+      "any_mcp_signal_pct": 8.5,
+      "openapi_spec": 4031,
+      "openapi_spec_pct": 3.58,
+      "public_rest_api": 45878,
+      "public_rest_api_pct": 40.79,
+      "closed_or_concierge": 66588,
+      "closed_or_concierge_pct": 59.21,
+      "waterfall": {
+        "native_mcp": 9468,
+        "native_mcp_pct": 8.42,
+        "openapi_no_mcp": 2178,
+        "openapi_no_mcp_pct": 1.94,
+        "public_api_no_openapi": 34999,
+        "public_api_no_openapi_pct": 31.12,
+        "closed_concierge": 65821,
+        "closed_concierge_pct": 58.53
+      },
+      "auth": {
+        "oauth2": 13980,
+        "oauth2_pct": 12.43,
+        "api_key": 26371,
+        "api_key_pct": 23.45,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 18,
+        "basic_other_pct": 0.02,
+        "none_or_closed": 72097,
+        "none_or_closed_pct": 64.11
+      },
+      "legacy_signals": {
+        "onprem_db": 10552,
+        "onprem_db_pct": 9.38,
+        "desktop": 2024,
+        "desktop_pct": 1.8
+      },
+      "raw_catalog_modes": {
+        "openapi": 2334,
+        "rest": 38254,
+        "concierge": 69819,
+        "byo": 2059
+      },
+      "raw_catalog_auths": {
+        "oauth2": 3736,
+        "db_direct": 5038,
+        "api_key": 34424,
+        "concierge": 69248,
+        "basic": 20
+      }
+    },
+    "International_and_Global": {
+      "total": 54738,
+      "bespoke_done": 43963,
+      "bespoke_r2": 43963,
+      "native_official_mcp": 2511,
+      "native_official_mcp_pct": 4.59,
+      "any_mcp_signal": 2527,
+      "any_mcp_signal_pct": 4.62,
+      "openapi_spec": 1041,
+      "openapi_spec_pct": 1.9,
+      "public_rest_api": 16102,
+      "public_rest_api_pct": 29.42,
+      "closed_or_concierge": 38636,
+      "closed_or_concierge_pct": 70.58,
+      "waterfall": {
+        "native_mcp": 2511,
+        "native_mcp_pct": 4.59,
+        "openapi_no_mcp": 645,
+        "openapi_no_mcp_pct": 1.18,
+        "public_api_no_openapi": 13292,
+        "public_api_no_openapi_pct": 24.28,
+        "closed_concierge": 38290,
+        "closed_concierge_pct": 69.95
+      },
+      "auth": {
+        "oauth2": 3892,
+        "oauth2_pct": 7.11,
+        "api_key": 9832,
+        "api_key_pct": 17.96,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 7,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 41007,
+        "none_or_closed_pct": 74.92
+      },
+      "legacy_signals": {
+        "onprem_db": 5001,
+        "onprem_db_pct": 9.14,
+        "desktop": 803,
+        "desktop_pct": 1.47
+      },
+      "raw_catalog_modes": {
+        "rest": 13604,
+        "openapi": 496,
+        "concierge": 39818,
+        "byo": 820
+      },
+      "raw_catalog_auths": {
+        "basic": 8,
+        "oauth2": 1083,
+        "concierge": 38663,
+        "api_key": 11882,
+        "db_direct": 3102
+      }
+    }
+  },
+  "by_popularity_band": [
+    {
+      "band": "top_1000_flagship",
+      "total": 1000,
+      "bespoke_done": 964,
+      "bespoke_r2": 964,
+      "native_official_mcp": 148,
+      "native_official_mcp_pct": 14.8,
+      "any_mcp_signal": 150,
+      "any_mcp_signal_pct": 15.0,
+      "openapi_spec": 108,
+      "openapi_spec_pct": 10.8,
+      "public_rest_api": 743,
+      "public_rest_api_pct": 74.3,
+      "closed_or_concierge": 257,
+      "closed_or_concierge_pct": 25.7,
+      "waterfall": {
+        "native_mcp": 148,
+        "native_mcp_pct": 14.8,
+        "openapi_no_mcp": 83,
+        "openapi_no_mcp_pct": 8.3,
+        "public_api_no_openapi": 514,
+        "public_api_no_openapi_pct": 51.4,
+        "closed_concierge": 255,
+        "closed_concierge_pct": 25.5
+      },
+      "auth": {
+        "oauth2": 501,
+        "oauth2_pct": 50.1,
+        "api_key": 183,
+        "api_key_pct": 18.3,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.1,
+        "none_or_closed": 315,
+        "none_or_closed_pct": 31.5
+      },
+      "legacy_signals": {
+        "onprem_db": 111,
+        "onprem_db_pct": 11.1,
+        "desktop": 13,
+        "desktop_pct": 1.3
+      },
+      "raw_catalog_modes": {
+        "openapi": 93,
+        "rest": 597,
+        "concierge": 308,
+        "byo": 2
+      },
+      "raw_catalog_auths": {
+        "oauth2": 387,
+        "db_direct": 52,
+        "api_key": 253,
+        "concierge": 307,
+        "basic": 1
+      }
+    },
+    {
+      "band": "rank_1001_10000",
+      "total": 9000,
+      "bespoke_done": 8342,
+      "bespoke_r2": 8342,
+      "native_official_mcp": 1243,
+      "native_official_mcp_pct": 13.81,
+      "any_mcp_signal": 1246,
+      "any_mcp_signal_pct": 13.84,
+      "openapi_spec": 494,
+      "openapi_spec_pct": 5.49,
+      "public_rest_api": 4853,
+      "public_rest_api_pct": 53.92,
+      "closed_or_concierge": 4147,
+      "closed_or_concierge_pct": 46.08,
+      "waterfall": {
+        "native_mcp": 1243,
+        "native_mcp_pct": 13.81,
+        "openapi_no_mcp": 235,
+        "openapi_no_mcp_pct": 2.61,
+        "public_api_no_openapi": 3410,
+        "public_api_no_openapi_pct": 37.89,
+        "closed_concierge": 4112,
+        "closed_concierge_pct": 45.69
+      },
+      "auth": {
+        "oauth2": 1677,
+        "oauth2_pct": 18.63,
+        "api_key": 2543,
+        "api_key_pct": 28.26,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 3,
+        "basic_other_pct": 0.03,
+        "none_or_closed": 4777,
+        "none_or_closed_pct": 53.08
+      },
+      "legacy_signals": {
+        "onprem_db": 1088,
+        "onprem_db_pct": 12.09,
+        "desktop": 108,
+        "desktop_pct": 1.2
+      },
+      "raw_catalog_modes": {
+        "concierge": 4611,
+        "rest": 3992,
+        "openapi": 327,
+        "byo": 70
+      },
+      "raw_catalog_auths": {
+        "concierge": 4587,
+        "api_key": 3547,
+        "oauth2": 382,
+        "db_direct": 481,
+        "basic": 3
+      }
+    },
+    {
+      "band": "rank_10001_50000",
+      "total": 40000,
+      "bespoke_done": 35708,
+      "bespoke_r2": 35708,
+      "native_official_mcp": 4382,
+      "native_official_mcp_pct": 10.96,
+      "any_mcp_signal": 4425,
+      "any_mcp_signal_pct": 11.06,
+      "openapi_spec": 2627,
+      "openapi_spec_pct": 6.57,
+      "public_rest_api": 18396,
+      "public_rest_api_pct": 45.99,
+      "closed_or_concierge": 21604,
+      "closed_or_concierge_pct": 54.01,
+      "waterfall": {
+        "native_mcp": 4382,
+        "native_mcp_pct": 10.96,
+        "openapi_no_mcp": 1360,
+        "openapi_no_mcp_pct": 3.4,
+        "public_api_no_openapi": 12883,
+        "public_api_no_openapi_pct": 32.21,
+        "closed_concierge": 21375,
+        "closed_concierge_pct": 53.44
+      },
+      "auth": {
+        "oauth2": 5702,
+        "oauth2_pct": 14.26,
+        "api_key": 10771,
+        "api_key_pct": 26.93,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 6,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 23521,
+        "none_or_closed_pct": 58.8
+      },
+      "legacy_signals": {
+        "onprem_db": 3558,
+        "onprem_db_pct": 8.89,
+        "desktop": 520,
+        "desktop_pct": 1.3
+      },
+      "raw_catalog_modes": {
+        "rest": 14817,
+        "openapi": 1953,
+        "concierge": 22787,
+        "byo": 443
+      },
+      "raw_catalog_auths": {
+        "basic": 7,
+        "oauth2": 1505,
+        "api_key": 14242,
+        "concierge": 22514,
+        "db_direct": 1732
+      }
+    },
+    {
+      "band": "rank_50001_plus_long_tail",
+      "total": 117204,
+      "bespoke_done": 98326,
+      "bespoke_r2": 98326,
+      "native_official_mcp": 6206,
+      "native_official_mcp_pct": 5.3,
+      "any_mcp_signal": 6260,
+      "any_mcp_signal_pct": 5.34,
+      "openapi_spec": 1843,
+      "openapi_spec_pct": 1.57,
+      "public_rest_api": 37988,
+      "public_rest_api_pct": 32.41,
+      "closed_or_concierge": 79216,
+      "closed_or_concierge_pct": 67.59,
+      "waterfall": {
+        "native_mcp": 6206,
+        "native_mcp_pct": 5.3,
+        "openapi_no_mcp": 1145,
+        "openapi_no_mcp_pct": 0.98,
+        "public_api_no_openapi": 31484,
+        "public_api_no_openapi_pct": 26.86,
+        "closed_concierge": 78369,
+        "closed_concierge_pct": 66.87
+      },
+      "auth": {
+        "oauth2": 9992,
+        "oauth2_pct": 8.53,
+        "api_key": 22706,
+        "api_key_pct": 19.37,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 15,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 84491,
+        "none_or_closed_pct": 72.09
+      },
+      "legacy_signals": {
+        "onprem_db": 10796,
+        "onprem_db_pct": 9.21,
+        "desktop": 2186,
+        "desktop_pct": 1.87
+      },
+      "raw_catalog_modes": {
+        "rest": 32452,
+        "concierge": 81931,
+        "byo": 2364,
+        "openapi": 457
+      },
+      "raw_catalog_auths": {
+        "db_direct": 5875,
+        "concierge": 80503,
+        "api_key": 28264,
+        "oauth2": 2545,
+        "basic": 17
+      }
+    }
+  ],
+  "by_category_ranked": [
+    {
+      "total": 1297,
+      "bespoke_done": 1277,
+      "bespoke_r2": 1277,
+      "native_official_mcp": 98,
+      "native_official_mcp_pct": 7.56,
+      "any_mcp_signal": 101,
+      "any_mcp_signal_pct": 7.79,
+      "openapi_spec": 59,
+      "openapi_spec_pct": 4.55,
+      "public_rest_api": 687,
+      "public_rest_api_pct": 52.97,
+      "closed_or_concierge": 610,
+      "closed_or_concierge_pct": 47.03,
+      "waterfall": {
+        "native_mcp": 98,
+        "native_mcp_pct": 7.56,
+        "openapi_no_mcp": 46,
+        "openapi_no_mcp_pct": 3.55,
+        "public_api_no_openapi": 548,
+        "public_api_no_openapi_pct": 42.25,
+        "closed_concierge": 605,
+        "closed_concierge_pct": 46.65
+      },
+      "auth": {
+        "oauth2": 217,
+        "oauth2_pct": 16.73,
+        "api_key": 382,
+        "api_key_pct": 29.45,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 698,
+        "none_or_closed_pct": 53.82
+      },
+      "legacy_signals": {
+        "onprem_db": 126,
+        "onprem_db_pct": 9.71,
+        "desktop": 15,
+        "desktop_pct": 1.16
+      },
+      "raw_catalog_modes": {
+        "openapi": 34,
+        "rest": 542,
+        "concierge": 686,
+        "byo": 35
+      },
+      "raw_catalog_auths": {
+        "oauth2": 90,
+        "api_key": 472,
+        "concierge": 705,
+        "db_direct": 30
+      },
+      "category": "Customer Support & Success"
+    },
+    {
+      "total": 10970,
+      "bespoke_done": 9631,
+      "bespoke_r2": 9631,
+      "native_official_mcp": 1226,
+      "native_official_mcp_pct": 11.18,
+      "any_mcp_signal": 1236,
+      "any_mcp_signal_pct": 11.27,
+      "openapi_spec": 491,
+      "openapi_spec_pct": 4.48,
+      "public_rest_api": 5537,
+      "public_rest_api_pct": 50.47,
+      "closed_or_concierge": 5433,
+      "closed_or_concierge_pct": 49.53,
+      "waterfall": {
+        "native_mcp": 1226,
+        "native_mcp_pct": 11.18,
+        "openapi_no_mcp": 287,
+        "openapi_no_mcp_pct": 2.62,
+        "public_api_no_openapi": 4136,
+        "public_api_no_openapi_pct": 37.7,
+        "closed_concierge": 5321,
+        "closed_concierge_pct": 48.51
+      },
+      "auth": {
+        "oauth2": 1882,
+        "oauth2_pct": 17.16,
+        "api_key": 2922,
+        "api_key_pct": 26.64,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 3,
+        "basic_other_pct": 0.03,
+        "none_or_closed": 6163,
+        "none_or_closed_pct": 56.18
+      },
+      "legacy_signals": {
+        "onprem_db": 2202,
+        "onprem_db_pct": 20.07,
+        "desktop": 350,
+        "desktop_pct": 3.19
+      },
+      "raw_catalog_modes": {
+        "openapi": 225,
+        "rest": 4644,
+        "concierge": 5848,
+        "byo": 253
+      },
+      "raw_catalog_auths": {
+        "oauth2": 544,
+        "db_direct": 834,
+        "api_key": 3953,
+        "concierge": 5636,
+        "basic": 3
+      },
+      "category": "DevOps & IT/Security"
+    },
+    {
+      "total": 10919,
+      "bespoke_done": 10595,
+      "bespoke_r2": 10595,
+      "native_official_mcp": 1475,
+      "native_official_mcp_pct": 13.51,
+      "any_mcp_signal": 1477,
+      "any_mcp_signal_pct": 13.53,
+      "openapi_spec": 427,
+      "openapi_spec_pct": 3.91,
+      "public_rest_api": 5062,
+      "public_rest_api_pct": 46.36,
+      "closed_or_concierge": 5857,
+      "closed_or_concierge_pct": 53.64,
+      "waterfall": {
+        "native_mcp": 1475,
+        "native_mcp_pct": 13.51,
+        "openapi_no_mcp": 172,
+        "openapi_no_mcp_pct": 1.58,
+        "public_api_no_openapi": 3521,
+        "public_api_no_openapi_pct": 32.25,
+        "closed_concierge": 5751,
+        "closed_concierge_pct": 52.67
+      },
+      "auth": {
+        "oauth2": 1470,
+        "oauth2_pct": 13.46,
+        "api_key": 3085,
+        "api_key_pct": 28.25,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 3,
+        "basic_other_pct": 0.03,
+        "none_or_closed": 6361,
+        "none_or_closed_pct": 58.26
+      },
+      "legacy_signals": {
+        "onprem_db": 615,
+        "onprem_db_pct": 5.63,
+        "desktop": 81,
+        "desktop_pct": 0.74
+      },
+      "raw_catalog_modes": {
+        "openapi": 293,
+        "rest": 4085,
+        "concierge": 6285,
+        "byo": 256
+      },
+      "raw_catalog_auths": {
+        "api_key": 3686,
+        "oauth2": 675,
+        "concierge": 6434,
+        "db_direct": 121,
+        "basic": 3
+      },
+      "category": "Marketing & Analytics"
+    },
+    {
+      "total": 1886,
+      "bespoke_done": 1838,
+      "bespoke_r2": 1838,
+      "native_official_mcp": 100,
+      "native_official_mcp_pct": 5.3,
+      "any_mcp_signal": 103,
+      "any_mcp_signal_pct": 5.46,
+      "openapi_spec": 75,
+      "openapi_spec_pct": 3.98,
+      "public_rest_api": 829,
+      "public_rest_api_pct": 43.96,
+      "closed_or_concierge": 1057,
+      "closed_or_concierge_pct": 56.04,
+      "waterfall": {
+        "native_mcp": 100,
+        "native_mcp_pct": 5.3,
+        "openapi_no_mcp": 58,
+        "openapi_no_mcp_pct": 3.08,
+        "public_api_no_openapi": 678,
+        "public_api_no_openapi_pct": 35.95,
+        "closed_concierge": 1050,
+        "closed_concierge_pct": 55.67
+      },
+      "auth": {
+        "oauth2": 199,
+        "oauth2_pct": 10.55,
+        "api_key": 549,
+        "api_key_pct": 29.11,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 1138,
+        "none_or_closed_pct": 60.34
+      },
+      "legacy_signals": {
+        "onprem_db": 78,
+        "onprem_db_pct": 4.14,
+        "desktop": 9,
+        "desktop_pct": 0.48
+      },
+      "raw_catalog_modes": {
+        "openapi": 48,
+        "rest": 668,
+        "concierge": 1132,
+        "byo": 38
+      },
+      "raw_catalog_auths": {
+        "api_key": 636,
+        "oauth2": 87,
+        "concierge": 1161,
+        "db_direct": 2
+      },
+      "category": "Finance, FinTech & Insurance"
+    },
+    {
+      "total": 4024,
+      "bespoke_done": 3917,
+      "bespoke_r2": 3917,
+      "native_official_mcp": 365,
+      "native_official_mcp_pct": 9.07,
+      "any_mcp_signal": 370,
+      "any_mcp_signal_pct": 9.19,
+      "openapi_spec": 150,
+      "openapi_spec_pct": 3.73,
+      "public_rest_api": 1607,
+      "public_rest_api_pct": 39.94,
+      "closed_or_concierge": 2417,
+      "closed_or_concierge_pct": 60.06,
+      "waterfall": {
+        "native_mcp": 365,
+        "native_mcp_pct": 9.07,
+        "openapi_no_mcp": 81,
+        "openapi_no_mcp_pct": 2.01,
+        "public_api_no_openapi": 1189,
+        "public_api_no_openapi_pct": 29.55,
+        "closed_concierge": 2389,
+        "closed_concierge_pct": 59.37
+      },
+      "auth": {
+        "oauth2": 644,
+        "oauth2_pct": 16.0,
+        "api_key": 848,
+        "api_key_pct": 21.07,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 2532,
+        "none_or_closed_pct": 62.92
+      },
+      "legacy_signals": {
+        "onprem_db": 345,
+        "onprem_db_pct": 8.57,
+        "desktop": 155,
+        "desktop_pct": 3.85
+      },
+      "raw_catalog_modes": {
+        "openapi": 86,
+        "rest": 1257,
+        "concierge": 2568,
+        "byo": 113
+      },
+      "raw_catalog_auths": {
+        "oauth2": 291,
+        "api_key": 1069,
+        "concierge": 2649,
+        "db_direct": 15
+      },
+      "category": "Collaboration & Productivity"
+    },
+    {
+      "total": 14101,
+      "bespoke_done": 12239,
+      "bespoke_r2": 12239,
+      "native_official_mcp": 1633,
+      "native_official_mcp_pct": 11.58,
+      "any_mcp_signal": 1646,
+      "any_mcp_signal_pct": 11.67,
+      "openapi_spec": 600,
+      "openapi_spec_pct": 4.26,
+      "public_rest_api": 5598,
+      "public_rest_api_pct": 39.7,
+      "closed_or_concierge": 8503,
+      "closed_or_concierge_pct": 60.3,
+      "waterfall": {
+        "native_mcp": 1633,
+        "native_mcp_pct": 11.58,
+        "openapi_no_mcp": 272,
+        "openapi_no_mcp_pct": 1.93,
+        "public_api_no_openapi": 3843,
+        "public_api_no_openapi_pct": 27.25,
+        "closed_concierge": 8353,
+        "closed_concierge_pct": 59.24
+      },
+      "auth": {
+        "oauth2": 2005,
+        "oauth2_pct": 14.22,
+        "api_key": 3069,
+        "api_key_pct": 21.76,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 3,
+        "basic_other_pct": 0.02,
+        "none_or_closed": 9024,
+        "none_or_closed_pct": 64.0
+      },
+      "legacy_signals": {
+        "onprem_db": 1138,
+        "onprem_db_pct": 8.07,
+        "desktop": 363,
+        "desktop_pct": 2.57
+      },
+      "raw_catalog_modes": {
+        "openapi": 364,
+        "rest": 4571,
+        "concierge": 8923,
+        "byo": 243
+      },
+      "raw_catalog_auths": {
+        "oauth2": 679,
+        "api_key": 4146,
+        "concierge": 8982,
+        "db_direct": 291,
+        "basic": 3
+      },
+      "category": "AI, Data & Automation"
+    },
+    {
+      "total": 32374,
+      "bespoke_done": 26732,
+      "bespoke_r2": 26732,
+      "native_official_mcp": 2493,
+      "native_official_mcp_pct": 7.7,
+      "any_mcp_signal": 2511,
+      "any_mcp_signal_pct": 7.76,
+      "openapi_spec": 1104,
+      "openapi_spec_pct": 3.41,
+      "public_rest_api": 12814,
+      "public_rest_api_pct": 39.58,
+      "closed_or_concierge": 19560,
+      "closed_or_concierge_pct": 60.42,
+      "waterfall": {
+        "native_mcp": 2493,
+        "native_mcp_pct": 7.7,
+        "openapi_no_mcp": 631,
+        "openapi_no_mcp_pct": 1.95,
+        "public_api_no_openapi": 9951,
+        "public_api_no_openapi_pct": 30.74,
+        "closed_concierge": 19299,
+        "closed_concierge_pct": 59.61
+      },
+      "auth": {
+        "oauth2": 3979,
+        "oauth2_pct": 12.29,
+        "api_key": 7015,
+        "api_key_pct": 21.67,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 21379,
+        "none_or_closed_pct": 66.04
+      },
+      "legacy_signals": {
+        "onprem_db": 4498,
+        "onprem_db_pct": 13.89,
+        "desktop": 468,
+        "desktop_pct": 1.45
+      },
+      "raw_catalog_modes": {
+        "openapi": 574,
+        "rest": 11396,
+        "concierge": 20004,
+        "byo": 400
+      },
+      "raw_catalog_auths": {
+        "api_key": 9749,
+        "oauth2": 632,
+        "concierge": 18690,
+        "db_direct": 3302,
+        "basic": 1
+      },
+      "category": "ERP & Accounting"
+    },
+    {
+      "total": 9268,
+      "bespoke_done": 8545,
+      "bespoke_r2": 8545,
+      "native_official_mcp": 713,
+      "native_official_mcp_pct": 7.69,
+      "any_mcp_signal": 720,
+      "any_mcp_signal_pct": 7.77,
+      "openapi_spec": 295,
+      "openapi_spec_pct": 3.18,
+      "public_rest_api": 3587,
+      "public_rest_api_pct": 38.7,
+      "closed_or_concierge": 5681,
+      "closed_or_concierge_pct": 61.3,
+      "waterfall": {
+        "native_mcp": 713,
+        "native_mcp_pct": 7.69,
+        "openapi_no_mcp": 174,
+        "openapi_no_mcp_pct": 1.88,
+        "public_api_no_openapi": 2753,
+        "public_api_no_openapi_pct": 29.7,
+        "closed_concierge": 5628,
+        "closed_concierge_pct": 60.73
+      },
+      "auth": {
+        "oauth2": 822,
+        "oauth2_pct": 8.87,
+        "api_key": 2390,
+        "api_key_pct": 25.79,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 6055,
+        "none_or_closed_pct": 65.33
+      },
+      "legacy_signals": {
+        "onprem_db": 457,
+        "onprem_db_pct": 4.93,
+        "desktop": 84,
+        "desktop_pct": 0.91
+      },
+      "raw_catalog_modes": {
+        "openapi": 178,
+        "rest": 2999,
+        "concierge": 5925,
+        "byo": 166
+      },
+      "raw_catalog_auths": {
+        "oauth2": 294,
+        "concierge": 5963,
+        "api_key": 2818,
+        "db_direct": 191,
+        "basic": 2
+      },
+      "category": "E-Commerce & Retail"
+    },
+    {
+      "total": 6331,
+      "bespoke_done": 5613,
+      "bespoke_r2": 5613,
+      "native_official_mcp": 432,
+      "native_official_mcp_pct": 6.82,
+      "any_mcp_signal": 436,
+      "any_mcp_signal_pct": 6.89,
+      "openapi_spec": 160,
+      "openapi_spec_pct": 2.53,
+      "public_rest_api": 2413,
+      "public_rest_api_pct": 38.11,
+      "closed_or_concierge": 3918,
+      "closed_or_concierge_pct": 61.89,
+      "waterfall": {
+        "native_mcp": 432,
+        "native_mcp_pct": 6.82,
+        "openapi_no_mcp": 89,
+        "openapi_no_mcp_pct": 1.41,
+        "public_api_no_openapi": 1923,
+        "public_api_no_openapi_pct": 30.37,
+        "closed_concierge": 3887,
+        "closed_concierge_pct": 61.4
+      },
+      "auth": {
+        "oauth2": 550,
+        "oauth2_pct": 8.69,
+        "api_key": 1589,
+        "api_key_pct": 25.1,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 4192,
+        "none_or_closed_pct": 66.21
+      },
+      "legacy_signals": {
+        "onprem_db": 344,
+        "onprem_db_pct": 5.43,
+        "desktop": 51,
+        "desktop_pct": 0.81
+      },
+      "raw_catalog_modes": {
+        "openapi": 97,
+        "rest": 2053,
+        "concierge": 4085,
+        "byo": 96
+      },
+      "raw_catalog_auths": {
+        "oauth2": 179,
+        "concierge": 4058,
+        "api_key": 1896,
+        "db_direct": 198
+      },
+      "category": "CRM & Sales"
+    },
+    {
+      "total": 6644,
+      "bespoke_done": 5757,
+      "bespoke_r2": 5757,
+      "native_official_mcp": 468,
+      "native_official_mcp_pct": 7.04,
+      "any_mcp_signal": 472,
+      "any_mcp_signal_pct": 7.1,
+      "openapi_spec": 205,
+      "openapi_spec_pct": 3.09,
+      "public_rest_api": 2494,
+      "public_rest_api_pct": 37.54,
+      "closed_or_concierge": 4150,
+      "closed_or_concierge_pct": 62.46,
+      "waterfall": {
+        "native_mcp": 468,
+        "native_mcp_pct": 7.04,
+        "openapi_no_mcp": 124,
+        "openapi_no_mcp_pct": 1.87,
+        "public_api_no_openapi": 1950,
+        "public_api_no_openapi_pct": 29.35,
+        "closed_concierge": 4102,
+        "closed_concierge_pct": 61.74
+      },
+      "auth": {
+        "oauth2": 790,
+        "oauth2_pct": 11.89,
+        "api_key": 1418,
+        "api_key_pct": 21.34,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 4436,
+        "none_or_closed_pct": 66.77
+      },
+      "legacy_signals": {
+        "onprem_db": 729,
+        "onprem_db_pct": 10.97,
+        "desktop": 78,
+        "desktop_pct": 1.17
+      },
+      "raw_catalog_modes": {
+        "openapi": 113,
+        "rest": 2161,
+        "concierge": 4256,
+        "byo": 114
+      },
+      "raw_catalog_auths": {
+        "oauth2": 188,
+        "api_key": 1864,
+        "db_direct": 480,
+        "concierge": 4112
+      },
+      "category": "Legal & Compliance"
+    },
+    {
+      "total": 1174,
+      "bespoke_done": 1114,
+      "bespoke_r2": 1114,
+      "native_official_mcp": 45,
+      "native_official_mcp_pct": 3.83,
+      "any_mcp_signal": 45,
+      "any_mcp_signal_pct": 3.83,
+      "openapi_spec": 28,
+      "openapi_spec_pct": 2.39,
+      "public_rest_api": 434,
+      "public_rest_api_pct": 36.97,
+      "closed_or_concierge": 740,
+      "closed_or_concierge_pct": 63.03,
+      "waterfall": {
+        "native_mcp": 45,
+        "native_mcp_pct": 3.83,
+        "openapi_no_mcp": 21,
+        "openapi_no_mcp_pct": 1.79,
+        "public_api_no_openapi": 371,
+        "public_api_no_openapi_pct": 31.6,
+        "closed_concierge": 737,
+        "closed_concierge_pct": 62.78
+      },
+      "auth": {
+        "oauth2": 93,
+        "oauth2_pct": 7.92,
+        "api_key": 271,
+        "api_key_pct": 23.08,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 810,
+        "none_or_closed_pct": 68.99
+      },
+      "legacy_signals": {
+        "onprem_db": 62,
+        "onprem_db_pct": 5.28,
+        "desktop": 10,
+        "desktop_pct": 0.85
+      },
+      "raw_catalog_modes": {
+        "openapi": 17,
+        "rest": 339,
+        "concierge": 783,
+        "byo": 35
+      },
+      "raw_catalog_auths": {
+        "api_key": 315,
+        "oauth2": 36,
+        "concierge": 812,
+        "db_direct": 11
+      },
+      "category": "Logistics & Fleet"
+    },
+    {
+      "total": 4778,
+      "bespoke_done": 4173,
+      "bespoke_r2": 4173,
+      "native_official_mcp": 242,
+      "native_official_mcp_pct": 5.06,
+      "any_mcp_signal": 244,
+      "any_mcp_signal_pct": 5.11,
+      "openapi_spec": 129,
+      "openapi_spec_pct": 2.7,
+      "public_rest_api": 1749,
+      "public_rest_api_pct": 36.61,
+      "closed_or_concierge": 3029,
+      "closed_or_concierge_pct": 63.39,
+      "waterfall": {
+        "native_mcp": 242,
+        "native_mcp_pct": 5.06,
+        "openapi_no_mcp": 83,
+        "openapi_no_mcp_pct": 1.74,
+        "public_api_no_openapi": 1452,
+        "public_api_no_openapi_pct": 30.39,
+        "closed_concierge": 3001,
+        "closed_concierge_pct": 62.81
+      },
+      "auth": {
+        "oauth2": 509,
+        "oauth2_pct": 10.65,
+        "api_key": 1053,
+        "api_key_pct": 22.04,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.02,
+        "none_or_closed": 3215,
+        "none_or_closed_pct": 67.29
+      },
+      "legacy_signals": {
+        "onprem_db": 314,
+        "onprem_db_pct": 6.57,
+        "desktop": 62,
+        "desktop_pct": 1.3
+      },
+      "raw_catalog_modes": {
+        "openapi": 78,
+        "rest": 1485,
+        "concierge": 3128,
+        "byo": 87
+      },
+      "raw_catalog_auths": {
+        "api_key": 1369,
+        "oauth2": 118,
+        "concierge": 3114,
+        "db_direct": 175,
+        "basic": 2
+      },
+      "category": "HR & Payroll"
+    },
+    {
+      "total": 791,
+      "bespoke_done": 777,
+      "bespoke_r2": 777,
+      "native_official_mcp": 17,
+      "native_official_mcp_pct": 2.15,
+      "any_mcp_signal": 18,
+      "any_mcp_signal_pct": 2.28,
+      "openapi_spec": 15,
+      "openapi_spec_pct": 1.9,
+      "public_rest_api": 282,
+      "public_rest_api_pct": 35.65,
+      "closed_or_concierge": 509,
+      "closed_or_concierge_pct": 64.35,
+      "waterfall": {
+        "native_mcp": 17,
+        "native_mcp_pct": 2.15,
+        "openapi_no_mcp": 12,
+        "openapi_no_mcp_pct": 1.52,
+        "public_api_no_openapi": 255,
+        "public_api_no_openapi_pct": 32.24,
+        "closed_concierge": 507,
+        "closed_concierge_pct": 64.1
+      },
+      "auth": {
+        "oauth2": 58,
+        "oauth2_pct": 7.33,
+        "api_key": 183,
+        "api_key_pct": 23.14,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 550,
+        "none_or_closed_pct": 69.53
+      },
+      "legacy_signals": {
+        "onprem_db": 30,
+        "onprem_db_pct": 3.79,
+        "desktop": 7,
+        "desktop_pct": 0.88
+      },
+      "raw_catalog_modes": {
+        "openapi": 7,
+        "rest": 232,
+        "concierge": 532,
+        "byo": 20
+      },
+      "raw_catalog_auths": {
+        "oauth2": 31,
+        "api_key": 204,
+        "concierge": 549,
+        "db_direct": 7
+      },
+      "category": "Field Service & Trades"
+    },
+    {
+      "total": 11064,
+      "bespoke_done": 8832,
+      "bespoke_r2": 8832,
+      "native_official_mcp": 484,
+      "native_official_mcp_pct": 4.37,
+      "any_mcp_signal": 484,
+      "any_mcp_signal_pct": 4.37,
+      "openapi_spec": 225,
+      "openapi_spec_pct": 2.03,
+      "public_rest_api": 3825,
+      "public_rest_api_pct": 34.57,
+      "closed_or_concierge": 7239,
+      "closed_or_concierge_pct": 65.43,
+      "waterfall": {
+        "native_mcp": 484,
+        "native_mcp_pct": 4.37,
+        "openapi_no_mcp": 149,
+        "openapi_no_mcp_pct": 1.35,
+        "public_api_no_openapi": 3250,
+        "public_api_no_openapi_pct": 29.37,
+        "closed_concierge": 7181,
+        "closed_concierge_pct": 64.9
+      },
+      "auth": {
+        "oauth2": 1121,
+        "oauth2_pct": 10.13,
+        "api_key": 2095,
+        "api_key_pct": 18.94,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 7848,
+        "none_or_closed_pct": 70.93
+      },
+      "legacy_signals": {
+        "onprem_db": 1407,
+        "onprem_db_pct": 12.72,
+        "desktop": 158,
+        "desktop_pct": 1.43
+      },
+      "raw_catalog_modes": {
+        "openapi": 107,
+        "rest": 3440,
+        "concierge": 7362,
+        "byo": 155
+      },
+      "raw_catalog_auths": {
+        "oauth2": 128,
+        "api_key": 2867,
+        "db_direct": 1173,
+        "concierge": 6896
+      },
+      "category": "Healthcare & Clinical"
+    },
+    {
+      "total": 10717,
+      "bespoke_done": 9023,
+      "bespoke_r2": 9023,
+      "native_official_mcp": 581,
+      "native_official_mcp_pct": 5.42,
+      "any_mcp_signal": 585,
+      "any_mcp_signal_pct": 5.46,
+      "openapi_spec": 278,
+      "openapi_spec_pct": 2.59,
+      "public_rest_api": 3639,
+      "public_rest_api_pct": 33.96,
+      "closed_or_concierge": 7078,
+      "closed_or_concierge_pct": 66.04,
+      "waterfall": {
+        "native_mcp": 581,
+        "native_mcp_pct": 5.42,
+        "openapi_no_mcp": 163,
+        "openapi_no_mcp_pct": 1.52,
+        "public_api_no_openapi": 2967,
+        "public_api_no_openapi_pct": 27.68,
+        "closed_concierge": 7006,
+        "closed_concierge_pct": 65.37
+      },
+      "auth": {
+        "oauth2": 890,
+        "oauth2_pct": 8.3,
+        "api_key": 2268,
+        "api_key_pct": 21.16,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 7558,
+        "none_or_closed_pct": 70.52
+      },
+      "legacy_signals": {
+        "onprem_db": 993,
+        "onprem_db_pct": 9.27,
+        "desktop": 168,
+        "desktop_pct": 1.57
+      },
+      "raw_catalog_modes": {
+        "rest": 3172,
+        "concierge": 7266,
+        "openapi": 141,
+        "byo": 138
+      },
+      "raw_catalog_auths": {
+        "api_key": 2873,
+        "oauth2": 153,
+        "concierge": 7021,
+        "db_direct": 669,
+        "basic": 1
+      },
+      "category": "Manufacturing & Supply Chain"
+    },
+    {
+      "total": 5329,
+      "bespoke_done": 4772,
+      "bespoke_r2": 4772,
+      "native_official_mcp": 277,
+      "native_official_mcp_pct": 5.2,
+      "any_mcp_signal": 278,
+      "any_mcp_signal_pct": 5.22,
+      "openapi_spec": 139,
+      "openapi_spec_pct": 2.61,
+      "public_rest_api": 1743,
+      "public_rest_api_pct": 32.71,
+      "closed_or_concierge": 3586,
+      "closed_or_concierge_pct": 67.29,
+      "waterfall": {
+        "native_mcp": 277,
+        "native_mcp_pct": 5.2,
+        "openapi_no_mcp": 76,
+        "openapi_no_mcp_pct": 1.43,
+        "public_api_no_openapi": 1418,
+        "public_api_no_openapi_pct": 26.61,
+        "closed_concierge": 3558,
+        "closed_concierge_pct": 66.77
+      },
+      "auth": {
+        "oauth2": 407,
+        "oauth2_pct": 7.64,
+        "api_key": 1119,
+        "api_key_pct": 21.0,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 3803,
+        "none_or_closed_pct": 71.36
+      },
+      "legacy_signals": {
+        "onprem_db": 312,
+        "onprem_db_pct": 5.85,
+        "desktop": 62,
+        "desktop_pct": 1.16
+      },
+      "raw_catalog_modes": {
+        "rest": 1472,
+        "openapi": 86,
+        "concierge": 3667,
+        "byo": 104
+      },
+      "raw_catalog_auths": {
+        "api_key": 1367,
+        "oauth2": 95,
+        "db_direct": 213,
+        "concierge": 3653,
+        "basic": 1
+      },
+      "category": "Construction & Real Estate"
+    },
+    {
+      "total": 1910,
+      "bespoke_done": 1847,
+      "bespoke_r2": 1847,
+      "native_official_mcp": 66,
+      "native_official_mcp_pct": 3.46,
+      "any_mcp_signal": 67,
+      "any_mcp_signal_pct": 3.51,
+      "openapi_spec": 30,
+      "openapi_spec_pct": 1.57,
+      "public_rest_api": 569,
+      "public_rest_api_pct": 29.79,
+      "closed_or_concierge": 1341,
+      "closed_or_concierge_pct": 70.21,
+      "waterfall": {
+        "native_mcp": 66,
+        "native_mcp_pct": 3.46,
+        "openapi_no_mcp": 15,
+        "openapi_no_mcp_pct": 0.79,
+        "public_api_no_openapi": 502,
+        "public_api_no_openapi_pct": 26.28,
+        "closed_concierge": 1327,
+        "closed_concierge_pct": 69.48
+      },
+      "auth": {
+        "oauth2": 95,
+        "oauth2_pct": 4.97,
+        "api_key": 408,
+        "api_key_pct": 21.36,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 1407,
+        "none_or_closed_pct": 73.66
+      },
+      "legacy_signals": {
+        "onprem_db": 51,
+        "onprem_db_pct": 2.67,
+        "desktop": 11,
+        "desktop_pct": 0.58
+      },
+      "raw_catalog_modes": {
+        "openapi": 17,
+        "rest": 467,
+        "concierge": 1389,
+        "byo": 37
+      },
+      "raw_catalog_auths": {
+        "oauth2": 42,
+        "concierge": 1421,
+        "api_key": 445,
+        "db_direct": 2
+      },
+      "category": "Hospitality & Food"
+    },
+    {
+      "total": 3315,
+      "bespoke_done": 3059,
+      "bespoke_r2": 3059,
+      "native_official_mcp": 102,
+      "native_official_mcp_pct": 3.08,
+      "any_mcp_signal": 103,
+      "any_mcp_signal_pct": 3.11,
+      "openapi_spec": 52,
+      "openapi_spec_pct": 1.57,
+      "public_rest_api": 907,
+      "public_rest_api_pct": 27.36,
+      "closed_or_concierge": 2408,
+      "closed_or_concierge_pct": 72.64,
+      "waterfall": {
+        "native_mcp": 102,
+        "native_mcp_pct": 3.08,
+        "openapi_no_mcp": 28,
+        "openapi_no_mcp_pct": 0.84,
+        "public_api_no_openapi": 787,
+        "public_api_no_openapi_pct": 23.74,
+        "closed_concierge": 2398,
+        "closed_concierge_pct": 72.34
+      },
+      "auth": {
+        "oauth2": 274,
+        "oauth2_pct": 8.27,
+        "api_key": 543,
+        "api_key_pct": 16.38,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 2498,
+        "none_or_closed_pct": 75.35
+      },
+      "legacy_signals": {
+        "onprem_db": 137,
+        "onprem_db_pct": 4.13,
+        "desktop": 48,
+        "desktop_pct": 1.45
+      },
+      "raw_catalog_modes": {
+        "openapi": 36,
+        "rest": 703,
+        "concierge": 2474,
+        "byo": 102
+      },
+      "raw_catalog_auths": {
+        "oauth2": 83,
+        "concierge": 2556,
+        "api_key": 649,
+        "db_direct": 27
+      },
+      "category": "Education & Nonprofit/Civic"
+    },
+    {
+      "total": 29856,
+      "bespoke_done": 23162,
+      "bespoke_r2": 23162,
+      "native_official_mcp": 1150,
+      "native_official_mcp_pct": 3.85,
+      "any_mcp_signal": 1173,
+      "any_mcp_signal_pct": 3.93,
+      "openapi_spec": 602,
+      "openapi_spec_pct": 2.02,
+      "public_rest_api": 8089,
+      "public_rest_api_pct": 27.09,
+      "closed_or_concierge": 21767,
+      "closed_or_concierge_pct": 72.91,
+      "waterfall": {
+        "native_mcp": 1150,
+        "native_mcp_pct": 3.85,
+        "openapi_no_mcp": 340,
+        "openapi_no_mcp_pct": 1.14,
+        "public_api_no_openapi": 6695,
+        "public_api_no_openapi_pct": 22.42,
+        "closed_concierge": 21671,
+        "closed_concierge_pct": 72.59
+      },
+      "auth": {
+        "oauth2": 1845,
+        "oauth2_pct": 6.18,
+        "api_key": 4928,
+        "api_key_pct": 16.51,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 12,
+        "basic_other_pct": 0.04,
+        "none_or_closed": 23071,
+        "none_or_closed_pct": 77.27
+      },
+      "legacy_signals": {
+        "onprem_db": 1707,
+        "onprem_db_pct": 5.72,
+        "desktop": 640,
+        "desktop_pct": 2.14
+      },
+      "raw_catalog_modes": {
+        "concierge": 22967,
+        "rest": 6092,
+        "openapi": 323,
+        "byo": 474
+      },
+      "raw_catalog_auths": {
+        "concierge": 23132,
+        "api_key": 5853,
+        "oauth2": 463,
+        "db_direct": 396,
+        "basic": 12
+      },
+      "category": "Other B2B Software"
+    },
+    {
+      "total": 456,
+      "bespoke_done": 437,
+      "bespoke_r2": 437,
+      "native_official_mcp": 12,
+      "native_official_mcp_pct": 2.63,
+      "any_mcp_signal": 12,
+      "any_mcp_signal_pct": 2.63,
+      "openapi_spec": 8,
+      "openapi_spec_pct": 1.75,
+      "public_rest_api": 115,
+      "public_rest_api_pct": 25.22,
+      "closed_or_concierge": 341,
+      "closed_or_concierge_pct": 74.78,
+      "waterfall": {
+        "native_mcp": 12,
+        "native_mcp_pct": 2.63,
+        "openapi_no_mcp": 2,
+        "openapi_no_mcp_pct": 0.44,
+        "public_api_no_openapi": 102,
+        "public_api_no_openapi_pct": 22.37,
+        "closed_concierge": 340,
+        "closed_concierge_pct": 74.56
+      },
+      "auth": {
+        "oauth2": 22,
+        "oauth2_pct": 4.82,
+        "api_key": 68,
+        "api_key_pct": 14.91,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 366,
+        "none_or_closed_pct": 80.26
+      },
+      "legacy_signals": {
+        "onprem_db": 8,
+        "onprem_db_pct": 1.75,
+        "desktop": 7,
+        "desktop_pct": 1.54
+      },
+      "raw_catalog_modes": {
+        "concierge": 357,
+        "rest": 80,
+        "openapi": 6,
+        "byo": 13
+      },
+      "raw_catalog_auths": {
+        "concierge": 367,
+        "api_key": 75,
+        "oauth2": 11,
+        "db_direct": 3
+      },
+      "category": "Automotive & Equipment"
+    }
+  ],
+  "by_language": [
+    {
+      "total": 127826,
+      "bespoke_done": 111391,
+      "bespoke_r2": 111391,
+      "native_official_mcp": 11311,
+      "native_official_mcp_pct": 8.85,
+      "any_mcp_signal": 11410,
+      "any_mcp_signal_pct": 8.93,
+      "openapi_spec": 4608,
+      "openapi_spec_pct": 3.6,
+      "public_rest_api": 55767,
+      "public_rest_api_pct": 43.63,
+      "closed_or_concierge": 72059,
+      "closed_or_concierge_pct": 56.37,
+      "waterfall": {
+        "native_mcp": 11311,
+        "native_mcp_pct": 8.85,
+        "openapi_no_mcp": 2464,
+        "openapi_no_mcp_pct": 1.93,
+        "public_api_no_openapi": 42976,
+        "public_api_no_openapi_pct": 33.62,
+        "closed_concierge": 71075,
+        "closed_concierge_pct": 55.6
+      },
+      "auth": {
+        "oauth2": 16571,
+        "oauth2_pct": 12.96,
+        "api_key": 32255,
+        "api_key_pct": 25.23,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 23,
+        "basic_other_pct": 0.02,
+        "none_or_closed": 78977,
+        "none_or_closed_pct": 61.78
+      },
+      "legacy_signals": {
+        "onprem_db": 13769,
+        "onprem_db_pct": 10.77,
+        "desktop": 2741,
+        "desktop_pct": 2.14
+      },
+      "raw_catalog_modes": {
+        "openapi": 2600,
+        "rest": 46708,
+        "concierge": 75990,
+        "byo": 2528
+      },
+      "raw_catalog_auths": {
+        "oauth2": 4276,
+        "api_key": 41814,
+        "db_direct": 6969,
+        "concierge": 74741,
+        "basic": 26
+      },
+      "lang": "en"
+    },
+    {
+      "total": 15380,
+      "bespoke_done": 12532,
+      "bespoke_r2": 12532,
+      "native_official_mcp": 1,
+      "native_official_mcp_pct": 0.01,
+      "any_mcp_signal": 2,
+      "any_mcp_signal_pct": 0.01,
+      "openapi_spec": 45,
+      "openapi_spec_pct": 0.29,
+      "public_rest_api": 292,
+      "public_rest_api_pct": 1.9,
+      "closed_or_concierge": 15088,
+      "closed_or_concierge_pct": 98.1,
+      "waterfall": {
+        "native_mcp": 1,
+        "native_mcp_pct": 0.01,
+        "openapi_no_mcp": 45,
+        "openapi_no_mcp_pct": 0.29,
+        "public_api_no_openapi": 246,
+        "public_api_no_openapi_pct": 1.6,
+        "closed_concierge": 15088,
+        "closed_concierge_pct": 98.1
+      },
+      "auth": {
+        "oauth2": 259,
+        "oauth2_pct": 1.68,
+        "api_key": 22,
+        "api_key_pct": 0.14,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 15099,
+        "none_or_closed_pct": 98.17
+      },
+      "legacy_signals": {
+        "onprem_db": 5,
+        "onprem_db_pct": 0.03,
+        "desktop": 0,
+        "desktop_pct": 0.0
+      },
+      "raw_catalog_modes": {
+        "openapi": 45,
+        "rest": 236,
+        "concierge": 15097,
+        "byo": 2
+      },
+      "raw_catalog_auths": {
+        "oauth2": 258,
+        "db_direct": 1,
+        "api_key": 22,
+        "concierge": 15099
+      },
+      "lang": "unknown"
+    },
+    {
+      "total": 6519,
+      "bespoke_done": 5063,
+      "bespoke_r2": 5063,
+      "native_official_mcp": 104,
+      "native_official_mcp_pct": 1.6,
+      "any_mcp_signal": 104,
+      "any_mcp_signal_pct": 1.6,
+      "openapi_spec": 75,
+      "openapi_spec_pct": 1.15,
+      "public_rest_api": 1459,
+      "public_rest_api_pct": 22.38,
+      "closed_or_concierge": 5060,
+      "closed_or_concierge_pct": 77.62,
+      "waterfall": {
+        "native_mcp": 104,
+        "native_mcp_pct": 1.6,
+        "openapi_no_mcp": 56,
+        "openapi_no_mcp_pct": 0.86,
+        "public_api_no_openapi": 1321,
+        "public_api_no_openapi_pct": 20.26,
+        "closed_concierge": 5038,
+        "closed_concierge_pct": 77.28
+      },
+      "auth": {
+        "oauth2": 146,
+        "oauth2_pct": 2.24,
+        "api_key": 1065,
+        "api_key_pct": 16.34,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.02,
+        "none_or_closed": 5307,
+        "none_or_closed_pct": 81.41
+      },
+      "legacy_signals": {
+        "onprem_db": 421,
+        "onprem_db_pct": 6.46,
+        "desktop": 14,
+        "desktop_pct": 0.21
+      },
+      "raw_catalog_modes": {
+        "rest": 1258,
+        "concierge": 5142,
+        "openapi": 38,
+        "byo": 81
+      },
+      "raw_catalog_auths": {
+        "oauth2": 49,
+        "concierge": 4984,
+        "api_key": 1143,
+        "db_direct": 342,
+        "basic": 1
+      },
+      "lang": "pt"
+    },
+    {
+      "total": 4700,
+      "bespoke_done": 3958,
+      "bespoke_r2": 3958,
+      "native_official_mcp": 163,
+      "native_official_mcp_pct": 3.47,
+      "any_mcp_signal": 164,
+      "any_mcp_signal_pct": 3.49,
+      "openapi_spec": 60,
+      "openapi_spec_pct": 1.28,
+      "public_rest_api": 945,
+      "public_rest_api_pct": 20.11,
+      "closed_or_concierge": 3755,
+      "closed_or_concierge_pct": 79.89,
+      "waterfall": {
+        "native_mcp": 163,
+        "native_mcp_pct": 3.47,
+        "openapi_no_mcp": 42,
+        "openapi_no_mcp_pct": 0.89,
+        "public_api_no_openapi": 786,
+        "public_api_no_openapi_pct": 16.72,
+        "closed_concierge": 3709,
+        "closed_concierge_pct": 78.91
+      },
+      "auth": {
+        "oauth2": 227,
+        "oauth2_pct": 4.83,
+        "api_key": 571,
+        "api_key_pct": 12.15,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 3902,
+        "none_or_closed_pct": 83.02
+      },
+      "legacy_signals": {
+        "onprem_db": 441,
+        "onprem_db_pct": 9.38,
+        "desktop": 25,
+        "desktop_pct": 0.53
+      },
+      "raw_catalog_modes": {
+        "concierge": 3835,
+        "rest": 780,
+        "openapi": 20,
+        "byo": 65
+      },
+      "raw_catalog_auths": {
+        "concierge": 3705,
+        "api_key": 668,
+        "db_direct": 254,
+        "oauth2": 73
+      },
+      "lang": "de"
+    },
+    {
+      "total": 2817,
+      "bespoke_done": 2444,
+      "bespoke_r2": 2444,
+      "native_official_mcp": 73,
+      "native_official_mcp_pct": 2.59,
+      "any_mcp_signal": 73,
+      "any_mcp_signal_pct": 2.59,
+      "openapi_spec": 51,
+      "openapi_spec_pct": 1.81,
+      "public_rest_api": 751,
+      "public_rest_api_pct": 26.66,
+      "closed_or_concierge": 2066,
+      "closed_or_concierge_pct": 73.34,
+      "waterfall": {
+        "native_mcp": 73,
+        "native_mcp_pct": 2.59,
+        "openapi_no_mcp": 44,
+        "openapi_no_mcp_pct": 1.56,
+        "public_api_no_openapi": 645,
+        "public_api_no_openapi_pct": 22.9,
+        "closed_concierge": 2055,
+        "closed_concierge_pct": 72.95
+      },
+      "auth": {
+        "oauth2": 136,
+        "oauth2_pct": 4.83,
+        "api_key": 508,
+        "api_key_pct": 18.03,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 2173,
+        "none_or_closed_pct": 77.14
+      },
+      "legacy_signals": {
+        "onprem_db": 192,
+        "onprem_db_pct": 6.82,
+        "desktop": 7,
+        "desktop_pct": 0.25
+      },
+      "raw_catalog_modes": {
+        "rest": 630,
+        "concierge": 2120,
+        "byo": 46,
+        "openapi": 21
+      },
+      "raw_catalog_auths": {
+        "api_key": 579,
+        "concierge": 2085,
+        "db_direct": 121,
+        "oauth2": 32
+      },
+      "lang": "fr"
+    },
+    {
+      "total": 2715,
+      "bespoke_done": 2205,
+      "bespoke_r2": 2205,
+      "native_official_mcp": 75,
+      "native_official_mcp_pct": 2.76,
+      "any_mcp_signal": 76,
+      "any_mcp_signal_pct": 2.8,
+      "openapi_spec": 59,
+      "openapi_spec_pct": 2.17,
+      "public_rest_api": 613,
+      "public_rest_api_pct": 22.58,
+      "closed_or_concierge": 2102,
+      "closed_or_concierge_pct": 77.42,
+      "waterfall": {
+        "native_mcp": 75,
+        "native_mcp_pct": 2.76,
+        "openapi_no_mcp": 43,
+        "openapi_no_mcp_pct": 1.58,
+        "public_api_no_openapi": 503,
+        "public_api_no_openapi_pct": 18.53,
+        "closed_concierge": 2094,
+        "closed_concierge_pct": 77.13
+      },
+      "auth": {
+        "oauth2": 111,
+        "oauth2_pct": 4.09,
+        "api_key": 410,
+        "api_key_pct": 15.1,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.04,
+        "none_or_closed": 2193,
+        "none_or_closed_pct": 80.77
+      },
+      "legacy_signals": {
+        "onprem_db": 154,
+        "onprem_db_pct": 5.67,
+        "desktop": 6,
+        "desktop_pct": 0.22
+      },
+      "raw_catalog_modes": {
+        "rest": 504,
+        "openapi": 30,
+        "concierge": 2148,
+        "byo": 33
+      },
+      "raw_catalog_auths": {
+        "api_key": 470,
+        "concierge": 2104,
+        "db_direct": 106,
+        "oauth2": 34,
+        "basic": 1
+      },
+      "lang": "es"
+    },
+    {
+      "total": 1027,
+      "bespoke_done": 860,
+      "bespoke_r2": 860,
+      "native_official_mcp": 29,
+      "native_official_mcp_pct": 2.82,
+      "any_mcp_signal": 29,
+      "any_mcp_signal_pct": 2.82,
+      "openapi_spec": 13,
+      "openapi_spec_pct": 1.27,
+      "public_rest_api": 233,
+      "public_rest_api_pct": 22.69,
+      "closed_or_concierge": 794,
+      "closed_or_concierge_pct": 77.31,
+      "waterfall": {
+        "native_mcp": 29,
+        "native_mcp_pct": 2.82,
+        "openapi_no_mcp": 10,
+        "openapi_no_mcp_pct": 0.97,
+        "public_api_no_openapi": 201,
+        "public_api_no_openapi_pct": 19.57,
+        "closed_concierge": 787,
+        "closed_concierge_pct": 76.63
+      },
+      "auth": {
+        "oauth2": 48,
+        "oauth2_pct": 4.67,
+        "api_key": 148,
+        "api_key_pct": 14.41,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 831,
+        "none_or_closed_pct": 80.92
+      },
+      "legacy_signals": {
+        "onprem_db": 47,
+        "onprem_db_pct": 4.58,
+        "desktop": 1,
+        "desktop_pct": 0.1
+      },
+      "raw_catalog_modes": {
+        "concierge": 816,
+        "openapi": 9,
+        "rest": 194,
+        "byo": 8
+      },
+      "raw_catalog_auths": {
+        "concierge": 806,
+        "api_key": 173,
+        "oauth2": 15,
+        "db_direct": 33
+      },
+      "lang": "nl"
+    },
+    {
+      "total": 854,
+      "bespoke_done": 658,
+      "bespoke_r2": 658,
+      "native_official_mcp": 10,
+      "native_official_mcp_pct": 1.17,
+      "any_mcp_signal": 10,
+      "any_mcp_signal_pct": 1.17,
+      "openapi_spec": 5,
+      "openapi_spec_pct": 0.59,
+      "public_rest_api": 160,
+      "public_rest_api_pct": 18.74,
+      "closed_or_concierge": 694,
+      "closed_or_concierge_pct": 81.26,
+      "waterfall": {
+        "native_mcp": 10,
+        "native_mcp_pct": 1.17,
+        "openapi_no_mcp": 4,
+        "openapi_no_mcp_pct": 0.47,
+        "public_api_no_openapi": 150,
+        "public_api_no_openapi_pct": 17.56,
+        "closed_concierge": 690,
+        "closed_concierge_pct": 80.8
+      },
+      "auth": {
+        "oauth2": 14,
+        "oauth2_pct": 1.64,
+        "api_key": 118,
+        "api_key_pct": 13.82,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 722,
+        "none_or_closed_pct": 84.54
+      },
+      "legacy_signals": {
+        "onprem_db": 73,
+        "onprem_db_pct": 8.55,
+        "desktop": 3,
+        "desktop_pct": 0.35
+      },
+      "raw_catalog_modes": {
+        "rest": 142,
+        "concierge": 703,
+        "byo": 9
+      },
+      "raw_catalog_auths": {
+        "api_key": 130,
+        "concierge": 675,
+        "db_direct": 47,
+        "oauth2": 2
+      },
+      "lang": "it"
+    },
+    {
+      "total": 650,
+      "bespoke_done": 560,
+      "bespoke_r2": 560,
+      "native_official_mcp": 35,
+      "native_official_mcp_pct": 5.38,
+      "any_mcp_signal": 35,
+      "any_mcp_signal_pct": 5.38,
+      "openapi_spec": 5,
+      "openapi_spec_pct": 0.77,
+      "public_rest_api": 191,
+      "public_rest_api_pct": 29.38,
+      "closed_or_concierge": 459,
+      "closed_or_concierge_pct": 70.62,
+      "waterfall": {
+        "native_mcp": 35,
+        "native_mcp_pct": 5.38,
+        "openapi_no_mcp": 2,
+        "openapi_no_mcp_pct": 0.31,
+        "public_api_no_openapi": 163,
+        "public_api_no_openapi_pct": 25.08,
+        "closed_concierge": 450,
+        "closed_concierge_pct": 69.23
+      },
+      "auth": {
+        "oauth2": 45,
+        "oauth2_pct": 6.92,
+        "api_key": 121,
+        "api_key_pct": 18.62,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 484,
+        "none_or_closed_pct": 74.46
+      },
+      "legacy_signals": {
+        "onprem_db": 21,
+        "onprem_db_pct": 3.23,
+        "desktop": 0,
+        "desktop_pct": 0.0
+      },
+      "raw_catalog_modes": {
+        "rest": 153,
+        "concierge": 487,
+        "byo": 9,
+        "openapi": 1
+      },
+      "raw_catalog_auths": {
+        "api_key": 135,
+        "concierge": 490,
+        "oauth2": 16,
+        "db_direct": 9
+      },
+      "lang": "ja"
+    },
+    {
+      "total": 511,
+      "bespoke_done": 278,
+      "bespoke_r2": 278,
+      "native_official_mcp": 4,
+      "native_official_mcp_pct": 0.78,
+      "any_mcp_signal": 4,
+      "any_mcp_signal_pct": 0.78,
+      "openapi_spec": 7,
+      "openapi_spec_pct": 1.37,
+      "public_rest_api": 102,
+      "public_rest_api_pct": 19.96,
+      "closed_or_concierge": 409,
+      "closed_or_concierge_pct": 80.04,
+      "waterfall": {
+        "native_mcp": 4,
+        "native_mcp_pct": 0.78,
+        "openapi_no_mcp": 6,
+        "openapi_no_mcp_pct": 1.17,
+        "public_api_no_openapi": 92,
+        "public_api_no_openapi_pct": 18.0,
+        "closed_concierge": 409,
+        "closed_concierge_pct": 80.04
+      },
+      "auth": {
+        "oauth2": 19,
+        "oauth2_pct": 3.72,
+        "api_key": 55,
+        "api_key_pct": 10.76,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 437,
+        "none_or_closed_pct": 85.52
+      },
+      "legacy_signals": {
+        "onprem_db": 88,
+        "onprem_db_pct": 17.22,
+        "desktop": 8,
+        "desktop_pct": 1.57
+      },
+      "raw_catalog_modes": {
+        "concierge": 415,
+        "rest": 90,
+        "openapi": 1,
+        "byo": 5
+      },
+      "raw_catalog_auths": {
+        "concierge": 366,
+        "api_key": 65,
+        "db_direct": 73,
+        "oauth2": 7
+      },
+      "lang": "ro"
+    },
+    {
+      "total": 457,
+      "bespoke_done": 374,
+      "bespoke_r2": 374,
+      "native_official_mcp": 10,
+      "native_official_mcp_pct": 2.19,
+      "any_mcp_signal": 10,
+      "any_mcp_signal_pct": 2.19,
+      "openapi_spec": 14,
+      "openapi_spec_pct": 3.06,
+      "public_rest_api": 119,
+      "public_rest_api_pct": 26.04,
+      "closed_or_concierge": 338,
+      "closed_or_concierge_pct": 73.96,
+      "waterfall": {
+        "native_mcp": 10,
+        "native_mcp_pct": 2.19,
+        "openapi_no_mcp": 12,
+        "openapi_no_mcp_pct": 2.63,
+        "public_api_no_openapi": 98,
+        "public_api_no_openapi_pct": 21.44,
+        "closed_concierge": 337,
+        "closed_concierge_pct": 73.74
+      },
+      "auth": {
+        "oauth2": 18,
+        "oauth2_pct": 3.94,
+        "api_key": 85,
+        "api_key_pct": 18.6,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 354,
+        "none_or_closed_pct": 77.46
+      },
+      "legacy_signals": {
+        "onprem_db": 29,
+        "onprem_db_pct": 6.35,
+        "desktop": 3,
+        "desktop_pct": 0.66
+      },
+      "raw_catalog_modes": {
+        "rest": 104,
+        "openapi": 4,
+        "concierge": 346,
+        "byo": 3
+      },
+      "raw_catalog_auths": {
+        "api_key": 94,
+        "oauth2": 7,
+        "concierge": 338,
+        "db_direct": 18
+      },
+      "lang": "pl"
+    },
+    {
+      "total": 389,
+      "bespoke_done": 345,
+      "bespoke_r2": 345,
+      "native_official_mcp": 17,
+      "native_official_mcp_pct": 4.37,
+      "any_mcp_signal": 17,
+      "any_mcp_signal_pct": 4.37,
+      "openapi_spec": 22,
+      "openapi_spec_pct": 5.66,
+      "public_rest_api": 182,
+      "public_rest_api_pct": 46.79,
+      "closed_or_concierge": 207,
+      "closed_or_concierge_pct": 53.21,
+      "waterfall": {
+        "native_mcp": 17,
+        "native_mcp_pct": 4.37,
+        "openapi_no_mcp": 18,
+        "openapi_no_mcp_pct": 4.63,
+        "public_api_no_openapi": 148,
+        "public_api_no_openapi_pct": 38.05,
+        "closed_concierge": 206,
+        "closed_concierge_pct": 52.96
+      },
+      "auth": {
+        "oauth2": 34,
+        "oauth2_pct": 8.74,
+        "api_key": 118,
+        "api_key_pct": 30.33,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 237,
+        "none_or_closed_pct": 60.93
+      },
+      "legacy_signals": {
+        "onprem_db": 56,
+        "onprem_db_pct": 14.4,
+        "desktop": 3,
+        "desktop_pct": 0.77
+      },
+      "raw_catalog_modes": {
+        "rest": 145,
+        "concierge": 224,
+        "openapi": 11,
+        "byo": 9
+      },
+      "raw_catalog_auths": {
+        "api_key": 139,
+        "concierge": 222,
+        "oauth2": 4,
+        "db_direct": 24
+      },
+      "lang": "ru"
+    },
+    {
+      "total": 389,
+      "bespoke_done": 336,
+      "bespoke_r2": 336,
+      "native_official_mcp": 24,
+      "native_official_mcp_pct": 6.17,
+      "any_mcp_signal": 24,
+      "any_mcp_signal_pct": 6.17,
+      "openapi_spec": 17,
+      "openapi_spec_pct": 4.37,
+      "public_rest_api": 219,
+      "public_rest_api_pct": 56.3,
+      "closed_or_concierge": 170,
+      "closed_or_concierge_pct": 43.7,
+      "waterfall": {
+        "native_mcp": 24,
+        "native_mcp_pct": 6.17,
+        "openapi_no_mcp": 11,
+        "openapi_no_mcp_pct": 2.83,
+        "public_api_no_openapi": 187,
+        "public_api_no_openapi_pct": 48.07,
+        "closed_concierge": 167,
+        "closed_concierge_pct": 42.93
+      },
+      "auth": {
+        "oauth2": 50,
+        "oauth2_pct": 12.85,
+        "api_key": 125,
+        "api_key_pct": 32.13,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 214,
+        "none_or_closed_pct": 55.01
+      },
+      "legacy_signals": {
+        "onprem_db": 33,
+        "onprem_db_pct": 8.48,
+        "desktop": 4,
+        "desktop_pct": 1.03
+      },
+      "raw_catalog_modes": {
+        "concierge": 188,
+        "rest": 168,
+        "openapi": 4,
+        "byo": 29
+      },
+      "raw_catalog_auths": {
+        "concierge": 211,
+        "api_key": 158,
+        "oauth2": 9,
+        "db_direct": 11
+      },
+      "lang": "zh"
+    },
+    {
+      "total": 359,
+      "bespoke_done": 302,
+      "bespoke_r2": 302,
+      "native_official_mcp": 15,
+      "native_official_mcp_pct": 4.18,
+      "any_mcp_signal": 15,
+      "any_mcp_signal_pct": 4.18,
+      "openapi_spec": 15,
+      "openapi_spec_pct": 4.18,
+      "public_rest_api": 104,
+      "public_rest_api_pct": 28.97,
+      "closed_or_concierge": 255,
+      "closed_or_concierge_pct": 71.03,
+      "waterfall": {
+        "native_mcp": 15,
+        "native_mcp_pct": 4.18,
+        "openapi_no_mcp": 10,
+        "openapi_no_mcp_pct": 2.79,
+        "public_api_no_openapi": 81,
+        "public_api_no_openapi_pct": 22.56,
+        "closed_concierge": 253,
+        "closed_concierge_pct": 70.47
+      },
+      "auth": {
+        "oauth2": 23,
+        "oauth2_pct": 6.41,
+        "api_key": 68,
+        "api_key_pct": 18.94,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 268,
+        "none_or_closed_pct": 74.65
+      },
+      "legacy_signals": {
+        "onprem_db": 24,
+        "onprem_db_pct": 6.69,
+        "desktop": 7,
+        "desktop_pct": 1.95
+      },
+      "raw_catalog_modes": {
+        "concierge": 263,
+        "openapi": 8,
+        "rest": 82,
+        "byo": 6
+      },
+      "raw_catalog_auths": {
+        "concierge": 257,
+        "api_key": 80,
+        "db_direct": 18,
+        "oauth2": 4
+      },
+      "lang": "tr"
+    },
+    {
+      "total": 320,
+      "bespoke_done": 242,
+      "bespoke_r2": 242,
+      "native_official_mcp": 16,
+      "native_official_mcp_pct": 5.0,
+      "any_mcp_signal": 16,
+      "any_mcp_signal_pct": 5.0,
+      "openapi_spec": 6,
+      "openapi_spec_pct": 1.88,
+      "public_rest_api": 67,
+      "public_rest_api_pct": 20.94,
+      "closed_or_concierge": 253,
+      "closed_or_concierge_pct": 79.06,
+      "waterfall": {
+        "native_mcp": 16,
+        "native_mcp_pct": 5.0,
+        "openapi_no_mcp": 6,
+        "openapi_no_mcp_pct": 1.88,
+        "public_api_no_openapi": 50,
+        "public_api_no_openapi_pct": 15.62,
+        "closed_concierge": 248,
+        "closed_concierge_pct": 77.5
+      },
+      "auth": {
+        "oauth2": 9,
+        "oauth2_pct": 2.81,
+        "api_key": 45,
+        "api_key_pct": 14.06,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 266,
+        "none_or_closed_pct": 83.12
+      },
+      "legacy_signals": {
+        "onprem_db": 13,
+        "onprem_db_pct": 4.06,
+        "desktop": 1,
+        "desktop_pct": 0.31
+      },
+      "raw_catalog_modes": {
+        "rest": 51,
+        "concierge": 261,
+        "openapi": 3,
+        "byo": 5
+      },
+      "raw_catalog_auths": {
+        "api_key": 49,
+        "db_direct": 8,
+        "concierge": 260,
+        "oauth2": 3
+      },
+      "lang": "no"
+    },
+    {
+      "total": 294,
+      "bespoke_done": 188,
+      "bespoke_r2": 188,
+      "native_official_mcp": 19,
+      "native_official_mcp_pct": 6.46,
+      "any_mcp_signal": 19,
+      "any_mcp_signal_pct": 6.46,
+      "openapi_spec": 5,
+      "openapi_spec_pct": 1.7,
+      "public_rest_api": 69,
+      "public_rest_api_pct": 23.47,
+      "closed_or_concierge": 225,
+      "closed_or_concierge_pct": 76.53,
+      "waterfall": {
+        "native_mcp": 19,
+        "native_mcp_pct": 6.46,
+        "openapi_no_mcp": 2,
+        "openapi_no_mcp_pct": 0.68,
+        "public_api_no_openapi": 54,
+        "public_api_no_openapi_pct": 18.37,
+        "closed_concierge": 219,
+        "closed_concierge_pct": 74.49
+      },
+      "auth": {
+        "oauth2": 14,
+        "oauth2_pct": 4.76,
+        "api_key": 44,
+        "api_key_pct": 14.97,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 236,
+        "none_or_closed_pct": 80.27
+      },
+      "legacy_signals": {
+        "onprem_db": 36,
+        "onprem_db_pct": 12.24,
+        "desktop": 1,
+        "desktop_pct": 0.34
+      },
+      "raw_catalog_modes": {
+        "concierge": 230,
+        "rest": 58,
+        "openapi": 3,
+        "byo": 3
+      },
+      "raw_catalog_auths": {
+        "concierge": 214,
+        "api_key": 50,
+        "oauth2": 7,
+        "db_direct": 23
+      },
+      "lang": "cs"
+    },
+    {
+      "total": 273,
+      "bespoke_done": 235,
+      "bespoke_r2": 235,
+      "native_official_mcp": 9,
+      "native_official_mcp_pct": 3.3,
+      "any_mcp_signal": 9,
+      "any_mcp_signal_pct": 3.3,
+      "openapi_spec": 8,
+      "openapi_spec_pct": 2.93,
+      "public_rest_api": 90,
+      "public_rest_api_pct": 32.97,
+      "closed_or_concierge": 183,
+      "closed_or_concierge_pct": 67.03,
+      "waterfall": {
+        "native_mcp": 9,
+        "native_mcp_pct": 3.3,
+        "openapi_no_mcp": 7,
+        "openapi_no_mcp_pct": 2.56,
+        "public_api_no_openapi": 75,
+        "public_api_no_openapi_pct": 27.47,
+        "closed_concierge": 182,
+        "closed_concierge_pct": 66.67
+      },
+      "auth": {
+        "oauth2": 15,
+        "oauth2_pct": 5.49,
+        "api_key": 61,
+        "api_key_pct": 22.34,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 197,
+        "none_or_closed_pct": 72.16
+      },
+      "legacy_signals": {
+        "onprem_db": 8,
+        "onprem_db_pct": 2.93,
+        "desktop": 0,
+        "desktop_pct": 0.0
+      },
+      "raw_catalog_modes": {
+        "rest": 70,
+        "concierge": 190,
+        "openapi": 4,
+        "byo": 9
+      },
+      "raw_catalog_auths": {
+        "api_key": 71,
+        "concierge": 193,
+        "db_direct": 6,
+        "oauth2": 3
+      },
+      "lang": "sv"
+    },
+    {
+      "total": 243,
+      "bespoke_done": 199,
+      "bespoke_r2": 199,
+      "native_official_mcp": 11,
+      "native_official_mcp_pct": 4.53,
+      "any_mcp_signal": 11,
+      "any_mcp_signal_pct": 4.53,
+      "openapi_spec": 7,
+      "openapi_spec_pct": 2.88,
+      "public_rest_api": 80,
+      "public_rest_api_pct": 32.92,
+      "closed_or_concierge": 163,
+      "closed_or_concierge_pct": 67.08,
+      "waterfall": {
+        "native_mcp": 11,
+        "native_mcp_pct": 4.53,
+        "openapi_no_mcp": 3,
+        "openapi_no_mcp_pct": 1.23,
+        "public_api_no_openapi": 66,
+        "public_api_no_openapi_pct": 27.16,
+        "closed_concierge": 163,
+        "closed_concierge_pct": 67.08
+      },
+      "auth": {
+        "oauth2": 40,
+        "oauth2_pct": 16.46,
+        "api_key": 43,
+        "api_key_pct": 17.7,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 160,
+        "none_or_closed_pct": 65.84
+      },
+      "legacy_signals": {
+        "onprem_db": 17,
+        "onprem_db_pct": 7.0,
+        "desktop": 0,
+        "desktop_pct": 0.0
+      },
+      "raw_catalog_modes": {
+        "rest": 68,
+        "concierge": 169,
+        "openapi": 3,
+        "byo": 3
+      },
+      "raw_catalog_auths": {
+        "api_key": 64,
+        "concierge": 160,
+        "db_direct": 13,
+        "oauth2": 6
+      },
+      "lang": "da"
+    },
+    {
+      "total": 205,
+      "bespoke_done": 132,
+      "bespoke_r2": 132,
+      "native_official_mcp": 1,
+      "native_official_mcp_pct": 0.49,
+      "any_mcp_signal": 1,
+      "any_mcp_signal_pct": 0.49,
+      "openapi_spec": 5,
+      "openapi_spec_pct": 2.44,
+      "public_rest_api": 53,
+      "public_rest_api_pct": 25.85,
+      "closed_or_concierge": 152,
+      "closed_or_concierge_pct": 74.15,
+      "waterfall": {
+        "native_mcp": 1,
+        "native_mcp_pct": 0.49,
+        "openapi_no_mcp": 5,
+        "openapi_no_mcp_pct": 2.44,
+        "public_api_no_openapi": 47,
+        "public_api_no_openapi_pct": 22.93,
+        "closed_concierge": 152,
+        "closed_concierge_pct": 74.15
+      },
+      "auth": {
+        "oauth2": 11,
+        "oauth2_pct": 5.37,
+        "api_key": 34,
+        "api_key_pct": 16.59,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 160,
+        "none_or_closed_pct": 78.05
+      },
+      "legacy_signals": {
+        "onprem_db": 10,
+        "onprem_db_pct": 4.88,
+        "desktop": 0,
+        "desktop_pct": 0.0
+      },
+      "raw_catalog_modes": {
+        "rest": 46,
+        "concierge": 157,
+        "openapi": 1,
+        "byo": 1
+      },
+      "raw_catalog_auths": {
+        "api_key": 40,
+        "concierge": 155,
+        "oauth2": 3,
+        "db_direct": 7
+      },
+      "lang": "fi"
+    }
+  ],
+  "by_hq_country_top20": [
+    {
+      "total": 112466,
+      "bespoke_done": 99377,
+      "bespoke_r2": 99377,
+      "native_official_mcp": 9468,
+      "native_official_mcp_pct": 8.42,
+      "any_mcp_signal": 9554,
+      "any_mcp_signal_pct": 8.5,
+      "openapi_spec": 4031,
+      "openapi_spec_pct": 3.58,
+      "public_rest_api": 45878,
+      "public_rest_api_pct": 40.79,
+      "closed_or_concierge": 66588,
+      "closed_or_concierge_pct": 59.21,
+      "waterfall": {
+        "native_mcp": 9468,
+        "native_mcp_pct": 8.42,
+        "openapi_no_mcp": 2178,
+        "openapi_no_mcp_pct": 1.94,
+        "public_api_no_openapi": 34999,
+        "public_api_no_openapi_pct": 31.12,
+        "closed_concierge": 65821,
+        "closed_concierge_pct": 58.53
+      },
+      "auth": {
+        "oauth2": 13980,
+        "oauth2_pct": 12.43,
+        "api_key": 26371,
+        "api_key_pct": 23.45,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 18,
+        "basic_other_pct": 0.02,
+        "none_or_closed": 72097,
+        "none_or_closed_pct": 64.11
+      },
+      "legacy_signals": {
+        "onprem_db": 10552,
+        "onprem_db_pct": 9.38,
+        "desktop": 2024,
+        "desktop_pct": 1.8
+      },
+      "raw_catalog_modes": {
+        "openapi": 2334,
+        "rest": 38254,
+        "concierge": 69819,
+        "byo": 2059
+      },
+      "raw_catalog_auths": {
+        "oauth2": 3736,
+        "db_direct": 5038,
+        "api_key": 34424,
+        "concierge": 69248,
+        "basic": 20
+      },
+      "hq_country": "US"
+    },
+    {
+      "total": 9696,
+      "bespoke_done": 8771,
+      "bespoke_r2": 8771,
+      "native_official_mcp": 1025,
+      "native_official_mcp_pct": 10.57,
+      "any_mcp_signal": 1030,
+      "any_mcp_signal_pct": 10.62,
+      "openapi_spec": 366,
+      "openapi_spec_pct": 3.77,
+      "public_rest_api": 4184,
+      "public_rest_api_pct": 43.15,
+      "closed_or_concierge": 5512,
+      "closed_or_concierge_pct": 56.85,
+      "waterfall": {
+        "native_mcp": 1025,
+        "native_mcp_pct": 10.57,
+        "openapi_no_mcp": 197,
+        "openapi_no_mcp_pct": 2.03,
+        "public_api_no_openapi": 3054,
+        "public_api_no_openapi_pct": 31.5,
+        "closed_concierge": 5420,
+        "closed_concierge_pct": 55.9
+      },
+      "auth": {
+        "oauth2": 1267,
+        "oauth2_pct": 13.07,
+        "api_key": 2446,
+        "api_key_pct": 25.23,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 5982,
+        "none_or_closed_pct": 61.7
+      },
+      "legacy_signals": {
+        "onprem_db": 889,
+        "onprem_db_pct": 9.17,
+        "desktop": 233,
+        "desktop_pct": 2.4
+      },
+      "raw_catalog_modes": {
+        "rest": 3482,
+        "concierge": 5814,
+        "openapi": 202,
+        "byo": 198
+      },
+      "raw_catalog_auths": {
+        "oauth2": 310,
+        "api_key": 3162,
+        "concierge": 5804,
+        "db_direct": 418,
+        "basic": 2
+      },
+      "hq_country": "GLOBAL"
+    },
+    {
+      "total": 7486,
+      "bespoke_done": 5782,
+      "bespoke_r2": 5782,
+      "native_official_mcp": 119,
+      "native_official_mcp_pct": 1.59,
+      "any_mcp_signal": 119,
+      "any_mcp_signal_pct": 1.59,
+      "openapi_spec": 79,
+      "openapi_spec_pct": 1.06,
+      "public_rest_api": 1715,
+      "public_rest_api_pct": 22.91,
+      "closed_or_concierge": 5771,
+      "closed_or_concierge_pct": 77.09,
+      "waterfall": {
+        "native_mcp": 119,
+        "native_mcp_pct": 1.59,
+        "openapi_no_mcp": 60,
+        "openapi_no_mcp_pct": 0.8,
+        "public_api_no_openapi": 1561,
+        "public_api_no_openapi_pct": 20.85,
+        "closed_concierge": 5746,
+        "closed_concierge_pct": 76.76
+      },
+      "auth": {
+        "oauth2": 192,
+        "oauth2_pct": 2.56,
+        "api_key": 1237,
+        "api_key_pct": 16.52,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.01,
+        "none_or_closed": 6056,
+        "none_or_closed_pct": 80.9
+      },
+      "legacy_signals": {
+        "onprem_db": 531,
+        "onprem_db_pct": 7.09,
+        "desktop": 28,
+        "desktop_pct": 0.37
+      },
+      "raw_catalog_modes": {
+        "rest": 1501,
+        "concierge": 5859,
+        "openapi": 31,
+        "byo": 95
+      },
+      "raw_catalog_auths": {
+        "oauth2": 54,
+        "concierge": 5671,
+        "api_key": 1341,
+        "db_direct": 419,
+        "basic": 1
+      },
+      "hq_country": "BR"
+    },
+    {
+      "total": 6668,
+      "bespoke_done": 5400,
+      "bespoke_r2": 5400,
+      "native_official_mcp": 273,
+      "native_official_mcp_pct": 4.09,
+      "any_mcp_signal": 277,
+      "any_mcp_signal_pct": 4.15,
+      "openapi_spec": 117,
+      "openapi_spec_pct": 1.75,
+      "public_rest_api": 2025,
+      "public_rest_api_pct": 30.37,
+      "closed_or_concierge": 4643,
+      "closed_or_concierge_pct": 69.63,
+      "waterfall": {
+        "native_mcp": 273,
+        "native_mcp_pct": 4.09,
+        "openapi_no_mcp": 71,
+        "openapi_no_mcp_pct": 1.06,
+        "public_api_no_openapi": 1720,
+        "public_api_no_openapi_pct": 25.79,
+        "closed_concierge": 4604,
+        "closed_concierge_pct": 69.05
+      },
+      "auth": {
+        "oauth2": 605,
+        "oauth2_pct": 9.07,
+        "api_key": 1177,
+        "api_key_pct": 17.65,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 4886,
+        "none_or_closed_pct": 73.28
+      },
+      "legacy_signals": {
+        "onprem_db": 556,
+        "onprem_db_pct": 8.34,
+        "desktop": 174,
+        "desktop_pct": 2.61
+      },
+      "raw_catalog_modes": {
+        "rest": 1744,
+        "openapi": 56,
+        "concierge": 4779,
+        "byo": 89
+      },
+      "raw_catalog_auths": {
+        "api_key": 1466,
+        "oauth2": 211,
+        "concierge": 4672,
+        "db_direct": 319
+      },
+      "hq_country": "GB"
+    },
+    {
+      "total": 4479,
+      "bespoke_done": 3706,
+      "bespoke_r2": 3706,
+      "native_official_mcp": 190,
+      "native_official_mcp_pct": 4.24,
+      "any_mcp_signal": 194,
+      "any_mcp_signal_pct": 4.33,
+      "openapi_spec": 88,
+      "openapi_spec_pct": 1.96,
+      "public_rest_api": 1133,
+      "public_rest_api_pct": 25.3,
+      "closed_or_concierge": 3346,
+      "closed_or_concierge_pct": 74.7,
+      "waterfall": {
+        "native_mcp": 190,
+        "native_mcp_pct": 4.24,
+        "openapi_no_mcp": 55,
+        "openapi_no_mcp_pct": 1.23,
+        "public_api_no_openapi": 915,
+        "public_api_no_openapi_pct": 20.43,
+        "closed_concierge": 3319,
+        "closed_concierge_pct": 74.1
+      },
+      "auth": {
+        "oauth2": 300,
+        "oauth2_pct": 6.7,
+        "api_key": 649,
+        "api_key_pct": 14.49,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 2,
+        "basic_other_pct": 0.04,
+        "none_or_closed": 3528,
+        "none_or_closed_pct": 78.77
+      },
+      "legacy_signals": {
+        "onprem_db": 470,
+        "onprem_db_pct": 10.49,
+        "desktop": 53,
+        "desktop_pct": 1.18
+      },
+      "raw_catalog_modes": {
+        "rest": 933,
+        "openapi": 38,
+        "concierge": 3450,
+        "byo": 58
+      },
+      "raw_catalog_auths": {
+        "basic": 2,
+        "oauth2": 98,
+        "concierge": 3332,
+        "api_key": 793,
+        "db_direct": 254
+      },
+      "hq_country": "DE"
+    },
+    {
+      "total": 3049,
+      "bespoke_done": 2592,
+      "bespoke_r2": 2592,
+      "native_official_mcp": 114,
+      "native_official_mcp_pct": 3.74,
+      "any_mcp_signal": 114,
+      "any_mcp_signal_pct": 3.74,
+      "openapi_spec": 41,
+      "openapi_spec_pct": 1.34,
+      "public_rest_api": 780,
+      "public_rest_api_pct": 25.58,
+      "closed_or_concierge": 2269,
+      "closed_or_concierge_pct": 74.42,
+      "waterfall": {
+        "native_mcp": 114,
+        "native_mcp_pct": 3.74,
+        "openapi_no_mcp": 28,
+        "openapi_no_mcp_pct": 0.92,
+        "public_api_no_openapi": 655,
+        "public_api_no_openapi_pct": 21.48,
+        "closed_concierge": 2252,
+        "closed_concierge_pct": 73.86
+      },
+      "auth": {
+        "oauth2": 183,
+        "oauth2_pct": 6.0,
+        "api_key": 465,
+        "api_key_pct": 15.25,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 2401,
+        "none_or_closed_pct": 78.75
+      },
+      "legacy_signals": {
+        "onprem_db": 276,
+        "onprem_db_pct": 9.05,
+        "desktop": 17,
+        "desktop_pct": 0.56
+      },
+      "raw_catalog_modes": {
+        "rest": 661,
+        "openapi": 12,
+        "concierge": 2332,
+        "byo": 44
+      },
+      "raw_catalog_auths": {
+        "oauth2": 38,
+        "api_key": 564,
+        "concierge": 2275,
+        "db_direct": 172
+      },
+      "hq_country": "FR"
+    },
+    {
+      "total": 2630,
+      "bespoke_done": 2256,
+      "bespoke_r2": 2256,
+      "native_official_mcp": 63,
+      "native_official_mcp_pct": 2.4,
+      "any_mcp_signal": 63,
+      "any_mcp_signal_pct": 2.4,
+      "openapi_spec": 21,
+      "openapi_spec_pct": 0.8,
+      "public_rest_api": 749,
+      "public_rest_api_pct": 28.48,
+      "closed_or_concierge": 1881,
+      "closed_or_concierge_pct": 71.52,
+      "waterfall": {
+        "native_mcp": 63,
+        "native_mcp_pct": 2.4,
+        "openapi_no_mcp": 16,
+        "openapi_no_mcp_pct": 0.61,
+        "public_api_no_openapi": 681,
+        "public_api_no_openapi_pct": 25.89,
+        "closed_concierge": 1870,
+        "closed_concierge_pct": 71.1
+      },
+      "auth": {
+        "oauth2": 174,
+        "oauth2_pct": 6.62,
+        "api_key": 442,
+        "api_key_pct": 16.81,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.04,
+        "none_or_closed": 2013,
+        "none_or_closed_pct": 76.54
+      },
+      "legacy_signals": {
+        "onprem_db": 263,
+        "onprem_db_pct": 10.0,
+        "desktop": 72,
+        "desktop_pct": 2.74
+      },
+      "raw_catalog_modes": {
+        "rest": 626,
+        "concierge": 1948,
+        "openapi": 7,
+        "byo": 49
+      },
+      "raw_catalog_auths": {
+        "api_key": 527,
+        "concierge": 1895,
+        "db_direct": 155,
+        "oauth2": 52,
+        "basic": 1
+      },
+      "hq_country": "IN"
+    },
+    {
+      "total": 1999,
+      "bespoke_done": 1557,
+      "bespoke_r2": 1557,
+      "native_official_mcp": 66,
+      "native_official_mcp_pct": 3.3,
+      "any_mcp_signal": 66,
+      "any_mcp_signal_pct": 3.3,
+      "openapi_spec": 27,
+      "openapi_spec_pct": 1.35,
+      "public_rest_api": 560,
+      "public_rest_api_pct": 28.01,
+      "closed_or_concierge": 1439,
+      "closed_or_concierge_pct": 71.99,
+      "waterfall": {
+        "native_mcp": 66,
+        "native_mcp_pct": 3.3,
+        "openapi_no_mcp": 16,
+        "openapi_no_mcp_pct": 0.8,
+        "public_api_no_openapi": 490,
+        "public_api_no_openapi_pct": 24.51,
+        "closed_concierge": 1427,
+        "closed_concierge_pct": 71.39
+      },
+      "auth": {
+        "oauth2": 132,
+        "oauth2_pct": 6.6,
+        "api_key": 352,
+        "api_key_pct": 17.61,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 1515,
+        "none_or_closed_pct": 75.79
+      },
+      "legacy_signals": {
+        "onprem_db": 170,
+        "onprem_db_pct": 8.5,
+        "desktop": 23,
+        "desktop_pct": 1.15
+      },
+      "raw_catalog_modes": {
+        "openapi": 16,
+        "rest": 474,
+        "concierge": 1475,
+        "byo": 34
+      },
+      "raw_catalog_auths": {
+        "oauth2": 39,
+        "concierge": 1424,
+        "api_key": 418,
+        "db_direct": 118
+      },
+      "hq_country": "AU"
+    },
+    {
+      "total": 1992,
+      "bespoke_done": 1194,
+      "bespoke_r2": 1194,
+      "native_official_mcp": 56,
+      "native_official_mcp_pct": 2.81,
+      "any_mcp_signal": 56,
+      "any_mcp_signal_pct": 2.81,
+      "openapi_spec": 39,
+      "openapi_spec_pct": 1.96,
+      "public_rest_api": 593,
+      "public_rest_api_pct": 29.77,
+      "closed_or_concierge": 1399,
+      "closed_or_concierge_pct": 70.23,
+      "waterfall": {
+        "native_mcp": 56,
+        "native_mcp_pct": 2.81,
+        "openapi_no_mcp": 26,
+        "openapi_no_mcp_pct": 1.31,
+        "public_api_no_openapi": 522,
+        "public_api_no_openapi_pct": 26.2,
+        "closed_concierge": 1388,
+        "closed_concierge_pct": 69.68
+      },
+      "auth": {
+        "oauth2": 118,
+        "oauth2_pct": 5.92,
+        "api_key": 346,
+        "api_key_pct": 17.37,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 1528,
+        "none_or_closed_pct": 76.71
+      },
+      "legacy_signals": {
+        "onprem_db": 326,
+        "onprem_db_pct": 16.37,
+        "desktop": 28,
+        "desktop_pct": 1.41
+      },
+      "raw_catalog_modes": {
+        "concierge": 1439,
+        "rest": 510,
+        "openapi": 11,
+        "byo": 32
+      },
+      "raw_catalog_auths": {
+        "concierge": 1309,
+        "api_key": 404,
+        "db_direct": 247,
+        "oauth2": 32
+      },
+      "hq_country": "RO"
+    },
+    {
+      "total": 1529,
+      "bespoke_done": 1148,
+      "bespoke_r2": 1148,
+      "native_official_mcp": 44,
+      "native_official_mcp_pct": 2.88,
+      "any_mcp_signal": 44,
+      "any_mcp_signal_pct": 2.88,
+      "openapi_spec": 27,
+      "openapi_spec_pct": 1.77,
+      "public_rest_api": 383,
+      "public_rest_api_pct": 25.05,
+      "closed_or_concierge": 1146,
+      "closed_or_concierge_pct": 74.95,
+      "waterfall": {
+        "native_mcp": 44,
+        "native_mcp_pct": 2.88,
+        "openapi_no_mcp": 19,
+        "openapi_no_mcp_pct": 1.24,
+        "public_api_no_openapi": 328,
+        "public_api_no_openapi_pct": 21.45,
+        "closed_concierge": 1138,
+        "closed_concierge_pct": 74.43
+      },
+      "auth": {
+        "oauth2": 82,
+        "oauth2_pct": 5.36,
+        "api_key": 232,
+        "api_key_pct": 15.17,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 1215,
+        "none_or_closed_pct": 79.46
+      },
+      "legacy_signals": {
+        "onprem_db": 147,
+        "onprem_db_pct": 9.61,
+        "desktop": 24,
+        "desktop_pct": 1.57
+      },
+      "raw_catalog_modes": {
+        "openapi": 16,
+        "concierge": 1171,
+        "rest": 318,
+        "byo": 24
+      },
+      "raw_catalog_auths": {
+        "oauth2": 22,
+        "concierge": 1127,
+        "api_key": 275,
+        "db_direct": 105
+      },
+      "hq_country": "CA"
+    },
+    {
+      "total": 1125,
+      "bespoke_done": 799,
+      "bespoke_r2": 799,
+      "native_official_mcp": 43,
+      "native_official_mcp_pct": 3.82,
+      "any_mcp_signal": 43,
+      "any_mcp_signal_pct": 3.82,
+      "openapi_spec": 9,
+      "openapi_spec_pct": 0.8,
+      "public_rest_api": 281,
+      "public_rest_api_pct": 24.98,
+      "closed_or_concierge": 844,
+      "closed_or_concierge_pct": 75.02,
+      "waterfall": {
+        "native_mcp": 43,
+        "native_mcp_pct": 3.82,
+        "openapi_no_mcp": 6,
+        "openapi_no_mcp_pct": 0.53,
+        "public_api_no_openapi": 242,
+        "public_api_no_openapi_pct": 21.51,
+        "closed_concierge": 834,
+        "closed_concierge_pct": 74.13
+      },
+      "auth": {
+        "oauth2": 69,
+        "oauth2_pct": 6.13,
+        "api_key": 172,
+        "api_key_pct": 15.29,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 884,
+        "none_or_closed_pct": 78.58
+      },
+      "legacy_signals": {
+        "onprem_db": 123,
+        "onprem_db_pct": 10.93,
+        "desktop": 7,
+        "desktop_pct": 0.62
+      },
+      "raw_catalog_modes": {
+        "rest": 244,
+        "concierge": 866,
+        "byo": 9,
+        "openapi": 6
+      },
+      "raw_catalog_auths": {
+        "api_key": 209,
+        "concierge": 813,
+        "oauth2": 15,
+        "db_direct": 88
+      },
+      "hq_country": "SG"
+    },
+    {
+      "total": 1065,
+      "bespoke_done": 796,
+      "bespoke_r2": 796,
+      "native_official_mcp": 47,
+      "native_official_mcp_pct": 4.41,
+      "any_mcp_signal": 47,
+      "any_mcp_signal_pct": 4.41,
+      "openapi_spec": 16,
+      "openapi_spec_pct": 1.5,
+      "public_rest_api": 270,
+      "public_rest_api_pct": 25.35,
+      "closed_or_concierge": 795,
+      "closed_or_concierge_pct": 74.65,
+      "waterfall": {
+        "native_mcp": 47,
+        "native_mcp_pct": 4.41,
+        "openapi_no_mcp": 14,
+        "openapi_no_mcp_pct": 1.31,
+        "public_api_no_openapi": 223,
+        "public_api_no_openapi_pct": 20.94,
+        "closed_concierge": 781,
+        "closed_concierge_pct": 73.33
+      },
+      "auth": {
+        "oauth2": 59,
+        "oauth2_pct": 5.54,
+        "api_key": 171,
+        "api_key_pct": 16.06,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 835,
+        "none_or_closed_pct": 78.4
+      },
+      "legacy_signals": {
+        "onprem_db": 90,
+        "onprem_db_pct": 8.45,
+        "desktop": 17,
+        "desktop_pct": 1.6
+      },
+      "raw_catalog_modes": {
+        "rest": 233,
+        "concierge": 813,
+        "openapi": 7,
+        "byo": 12
+      },
+      "raw_catalog_auths": {
+        "api_key": 202,
+        "oauth2": 18,
+        "concierge": 786,
+        "db_direct": 59
+      },
+      "hq_country": "NO"
+    },
+    {
+      "total": 1050,
+      "bespoke_done": 736,
+      "bespoke_r2": 736,
+      "native_official_mcp": 33,
+      "native_official_mcp_pct": 3.14,
+      "any_mcp_signal": 33,
+      "any_mcp_signal_pct": 3.14,
+      "openapi_spec": 18,
+      "openapi_spec_pct": 1.71,
+      "public_rest_api": 245,
+      "public_rest_api_pct": 23.33,
+      "closed_or_concierge": 805,
+      "closed_or_concierge_pct": 76.67,
+      "waterfall": {
+        "native_mcp": 33,
+        "native_mcp_pct": 3.14,
+        "openapi_no_mcp": 9,
+        "openapi_no_mcp_pct": 0.86,
+        "public_api_no_openapi": 210,
+        "public_api_no_openapi_pct": 20.0,
+        "closed_concierge": 798,
+        "closed_concierge_pct": 76.0
+      },
+      "auth": {
+        "oauth2": 53,
+        "oauth2_pct": 5.05,
+        "api_key": 147,
+        "api_key_pct": 14.0,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 850,
+        "none_or_closed_pct": 80.95
+      },
+      "legacy_signals": {
+        "onprem_db": 114,
+        "onprem_db_pct": 10.86,
+        "desktop": 13,
+        "desktop_pct": 1.24
+      },
+      "raw_catalog_modes": {
+        "rest": 204,
+        "concierge": 820,
+        "byo": 17,
+        "openapi": 9
+      },
+      "raw_catalog_auths": {
+        "oauth2": 11,
+        "api_key": 179,
+        "concierge": 780,
+        "db_direct": 80
+      },
+      "hq_country": "CH"
+    },
+    {
+      "total": 964,
+      "bespoke_done": 753,
+      "bespoke_r2": 753,
+      "native_official_mcp": 24,
+      "native_official_mcp_pct": 2.49,
+      "any_mcp_signal": 24,
+      "any_mcp_signal_pct": 2.49,
+      "openapi_spec": 14,
+      "openapi_spec_pct": 1.45,
+      "public_rest_api": 208,
+      "public_rest_api_pct": 21.58,
+      "closed_or_concierge": 756,
+      "closed_or_concierge_pct": 78.42,
+      "waterfall": {
+        "native_mcp": 24,
+        "native_mcp_pct": 2.49,
+        "openapi_no_mcp": 11,
+        "openapi_no_mcp_pct": 1.14,
+        "public_api_no_openapi": 180,
+        "public_api_no_openapi_pct": 18.67,
+        "closed_concierge": 749,
+        "closed_concierge_pct": 77.7
+      },
+      "auth": {
+        "oauth2": 39,
+        "oauth2_pct": 4.05,
+        "api_key": 134,
+        "api_key_pct": 13.9,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 791,
+        "none_or_closed_pct": 82.05
+      },
+      "legacy_signals": {
+        "onprem_db": 83,
+        "onprem_db_pct": 8.61,
+        "desktop": 7,
+        "desktop_pct": 0.73
+      },
+      "raw_catalog_modes": {
+        "rest": 173,
+        "concierge": 774,
+        "byo": 13,
+        "openapi": 4
+      },
+      "raw_catalog_auths": {
+        "oauth2": 14,
+        "api_key": 155,
+        "concierge": 749,
+        "db_direct": 46
+      },
+      "hq_country": "IT"
+    },
+    {
+      "total": 887,
+      "bespoke_done": 507,
+      "bespoke_r2": 507,
+      "native_official_mcp": 28,
+      "native_official_mcp_pct": 3.16,
+      "any_mcp_signal": 28,
+      "any_mcp_signal_pct": 3.16,
+      "openapi_spec": 9,
+      "openapi_spec_pct": 1.01,
+      "public_rest_api": 223,
+      "public_rest_api_pct": 25.14,
+      "closed_or_concierge": 664,
+      "closed_or_concierge_pct": 74.86,
+      "waterfall": {
+        "native_mcp": 28,
+        "native_mcp_pct": 3.16,
+        "openapi_no_mcp": 8,
+        "openapi_no_mcp_pct": 0.9,
+        "public_api_no_openapi": 194,
+        "public_api_no_openapi_pct": 21.87,
+        "closed_concierge": 657,
+        "closed_concierge_pct": 74.07
+      },
+      "auth": {
+        "oauth2": 38,
+        "oauth2_pct": 4.28,
+        "api_key": 131,
+        "api_key_pct": 14.77,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 718,
+        "none_or_closed_pct": 80.95
+      },
+      "legacy_signals": {
+        "onprem_db": 123,
+        "onprem_db_pct": 13.87,
+        "desktop": 6,
+        "desktop_pct": 0.68
+      },
+      "raw_catalog_modes": {
+        "openapi": 5,
+        "rest": 195,
+        "concierge": 677,
+        "byo": 10
+      },
+      "raw_catalog_auths": {
+        "oauth2": 12,
+        "api_key": 148,
+        "concierge": 628,
+        "db_direct": 99
+      },
+      "hq_country": "EE"
+    },
+    {
+      "total": 868,
+      "bespoke_done": 715,
+      "bespoke_r2": 715,
+      "native_official_mcp": 24,
+      "native_official_mcp_pct": 2.76,
+      "any_mcp_signal": 24,
+      "any_mcp_signal_pct": 2.76,
+      "openapi_spec": 11,
+      "openapi_spec_pct": 1.27,
+      "public_rest_api": 227,
+      "public_rest_api_pct": 26.15,
+      "closed_or_concierge": 641,
+      "closed_or_concierge_pct": 73.85,
+      "waterfall": {
+        "native_mcp": 24,
+        "native_mcp_pct": 2.76,
+        "openapi_no_mcp": 8,
+        "openapi_no_mcp_pct": 0.92,
+        "public_api_no_openapi": 203,
+        "public_api_no_openapi_pct": 23.39,
+        "closed_concierge": 633,
+        "closed_concierge_pct": 72.93
+      },
+      "auth": {
+        "oauth2": 45,
+        "oauth2_pct": 5.18,
+        "api_key": 146,
+        "api_key_pct": 16.82,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 677,
+        "none_or_closed_pct": 78.0
+      },
+      "legacy_signals": {
+        "onprem_db": 49,
+        "onprem_db_pct": 5.65,
+        "desktop": 9,
+        "desktop_pct": 1.04
+      },
+      "raw_catalog_modes": {
+        "rest": 197,
+        "concierge": 660,
+        "openapi": 3,
+        "byo": 8
+      },
+      "raw_catalog_auths": {
+        "api_key": 171,
+        "concierge": 654,
+        "oauth2": 10,
+        "db_direct": 33
+      },
+      "hq_country": "NL"
+    },
+    {
+      "total": 778,
+      "bespoke_done": 637,
+      "bespoke_r2": 637,
+      "native_official_mcp": 36,
+      "native_official_mcp_pct": 4.63,
+      "any_mcp_signal": 36,
+      "any_mcp_signal_pct": 4.63,
+      "openapi_spec": 4,
+      "openapi_spec_pct": 0.51,
+      "public_rest_api": 211,
+      "public_rest_api_pct": 27.12,
+      "closed_or_concierge": 567,
+      "closed_or_concierge_pct": 72.88,
+      "waterfall": {
+        "native_mcp": 36,
+        "native_mcp_pct": 4.63,
+        "openapi_no_mcp": 1,
+        "openapi_no_mcp_pct": 0.13,
+        "public_api_no_openapi": 182,
+        "public_api_no_openapi_pct": 23.39,
+        "closed_concierge": 559,
+        "closed_concierge_pct": 71.85
+      },
+      "auth": {
+        "oauth2": 52,
+        "oauth2_pct": 6.68,
+        "api_key": 131,
+        "api_key_pct": 16.84,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 595,
+        "none_or_closed_pct": 76.48
+      },
+      "legacy_signals": {
+        "onprem_db": 31,
+        "onprem_db_pct": 3.98,
+        "desktop": 3,
+        "desktop_pct": 0.39
+      },
+      "raw_catalog_modes": {
+        "rest": 175,
+        "concierge": 593,
+        "byo": 10
+      },
+      "raw_catalog_auths": {
+        "oauth2": 19,
+        "concierge": 593,
+        "db_direct": 16,
+        "api_key": 150
+      },
+      "hq_country": "JP"
+    },
+    {
+      "total": 711,
+      "bespoke_done": 581,
+      "bespoke_r2": 581,
+      "native_official_mcp": 13,
+      "native_official_mcp_pct": 1.83,
+      "any_mcp_signal": 13,
+      "any_mcp_signal_pct": 1.83,
+      "openapi_spec": 12,
+      "openapi_spec_pct": 1.69,
+      "public_rest_api": 126,
+      "public_rest_api_pct": 17.72,
+      "closed_or_concierge": 585,
+      "closed_or_concierge_pct": 82.28,
+      "waterfall": {
+        "native_mcp": 13,
+        "native_mcp_pct": 1.83,
+        "openapi_no_mcp": 7,
+        "openapi_no_mcp_pct": 0.98,
+        "public_api_no_openapi": 108,
+        "public_api_no_openapi_pct": 15.19,
+        "closed_concierge": 583,
+        "closed_concierge_pct": 82.0
+      },
+      "auth": {
+        "oauth2": 28,
+        "oauth2_pct": 3.94,
+        "api_key": 82,
+        "api_key_pct": 11.53,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 1,
+        "basic_other_pct": 0.14,
+        "none_or_closed": 600,
+        "none_or_closed_pct": 84.39
+      },
+      "legacy_signals": {
+        "onprem_db": 50,
+        "onprem_db_pct": 7.03,
+        "desktop": 1,
+        "desktop_pct": 0.14
+      },
+      "raw_catalog_modes": {
+        "rest": 112,
+        "concierge": 590,
+        "openapi": 2,
+        "byo": 7
+      },
+      "raw_catalog_auths": {
+        "api_key": 97,
+        "concierge": 572,
+        "db_direct": 33,
+        "oauth2": 8,
+        "basic": 1
+      },
+      "hq_country": "ES"
+    },
+    {
+      "total": 646,
+      "bespoke_done": 555,
+      "bespoke_r2": 555,
+      "native_official_mcp": 24,
+      "native_official_mcp_pct": 3.72,
+      "any_mcp_signal": 25,
+      "any_mcp_signal_pct": 3.87,
+      "openapi_spec": 20,
+      "openapi_spec_pct": 3.1,
+      "public_rest_api": 194,
+      "public_rest_api_pct": 30.03,
+      "closed_or_concierge": 452,
+      "closed_or_concierge_pct": 69.97,
+      "waterfall": {
+        "native_mcp": 24,
+        "native_mcp_pct": 3.72,
+        "openapi_no_mcp": 12,
+        "openapi_no_mcp_pct": 1.86,
+        "public_api_no_openapi": 161,
+        "public_api_no_openapi_pct": 24.92,
+        "closed_concierge": 449,
+        "closed_concierge_pct": 69.5
+      },
+      "auth": {
+        "oauth2": 50,
+        "oauth2_pct": 7.74,
+        "api_key": 119,
+        "api_key_pct": 18.42,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 477,
+        "none_or_closed_pct": 73.84
+      },
+      "legacy_signals": {
+        "onprem_db": 73,
+        "onprem_db_pct": 11.3,
+        "desktop": 7,
+        "desktop_pct": 1.08
+      },
+      "raw_catalog_modes": {
+        "concierge": 464,
+        "rest": 161,
+        "openapi": 10,
+        "byo": 11
+      },
+      "raw_catalog_auths": {
+        "concierge": 457,
+        "oauth2": 14,
+        "api_key": 144,
+        "db_direct": 31
+      },
+      "hq_country": "EU"
+    },
+    {
+      "total": 636,
+      "bespoke_done": 408,
+      "bespoke_r2": 408,
+      "native_official_mcp": 16,
+      "native_official_mcp_pct": 2.52,
+      "any_mcp_signal": 16,
+      "any_mcp_signal_pct": 2.52,
+      "openapi_spec": 7,
+      "openapi_spec_pct": 1.1,
+      "public_rest_api": 146,
+      "public_rest_api_pct": 22.96,
+      "closed_or_concierge": 490,
+      "closed_or_concierge_pct": 77.04,
+      "waterfall": {
+        "native_mcp": 16,
+        "native_mcp_pct": 2.52,
+        "openapi_no_mcp": 5,
+        "openapi_no_mcp_pct": 0.79,
+        "public_api_no_openapi": 126,
+        "public_api_no_openapi_pct": 19.81,
+        "closed_concierge": 489,
+        "closed_concierge_pct": 76.89
+      },
+      "auth": {
+        "oauth2": 34,
+        "oauth2_pct": 5.35,
+        "api_key": 81,
+        "api_key_pct": 12.74,
+        "bearer_token": 0,
+        "bearer_token_pct": 0.0,
+        "basic_other": 0,
+        "basic_other_pct": 0.0,
+        "none_or_closed": 521,
+        "none_or_closed_pct": 81.92
+      },
+      "legacy_signals": {
+        "onprem_db": 67,
+        "onprem_db_pct": 10.53,
+        "desktop": 4,
+        "desktop_pct": 0.63
+      },
+      "raw_catalog_modes": {
+        "concierge": 504,
+        "rest": 120,
+        "openapi": 3,
+        "byo": 9
+      },
+      "raw_catalog_auths": {
+        "concierge": 481,
+        "api_key": 98,
+        "db_direct": 49,
+        "oauth2": 8
+      },
+      "hq_country": "FI"
+    }
+  ],
+  "sample_native_mcp_flagships": [
+    {
+      "rank": 6,
+      "slug": "klaviyo",
+      "name": "Klaviyo",
+      "category": "Marketing & Analytics",
+      "domain": "klaviyo.com"
+    },
+    {
+      "rank": 7,
+      "slug": "datadog",
+      "name": "Datadog",
+      "category": "DevOps & IT/Security",
+      "domain": "datadoghq.com"
+    },
+    {
+      "rank": 11,
+      "slug": "trello",
+      "name": "Trello",
+      "category": "Collaboration & Productivity",
+      "domain": "trello.com"
+    },
+    {
+      "rank": 32,
+      "slug": "mulesoft",
+      "name": "MuleSoft",
+      "category": "AI, Data & Automation",
+      "domain": "mulesoft.com"
+    },
+    {
+      "rank": 35,
+      "slug": "linear",
+      "name": "Linear",
+      "category": "DevOps & IT/Security",
+      "domain": "linear.app"
+    },
+    {
+      "rank": 38,
+      "slug": "box",
+      "name": "Box",
+      "category": "Collaboration & Productivity",
+      "domain": "box.com"
+    },
+    {
+      "rank": 40,
+      "slug": "sparkpost",
+      "name": "SparkPost",
+      "category": "Marketing & Analytics",
+      "domain": "sparkpost.com"
+    },
+    {
+      "rank": 57,
+      "slug": "loom",
+      "name": "Loom",
+      "category": "Collaboration & Productivity",
+      "domain": "loom.com"
+    },
+    {
+      "rank": 87,
+      "slug": "synthesia",
+      "name": "Synthesia",
+      "category": "Marketing & Analytics",
+      "domain": "synthesia.io"
+    },
+    {
+      "rank": 93,
+      "slug": "wolfram",
+      "name": "Wolfram",
+      "category": "AI, Data & Automation",
+      "domain": "wolfram.com"
+    },
+    {
+      "rank": 124,
+      "slug": "sonatype-guide",
+      "name": "Sonatype Guide",
+      "category": "Manufacturing & Supply Chain",
+      "domain": "sonatype.com"
+    },
+    {
+      "rank": 127,
+      "slug": "time-doctor",
+      "name": "Time Doctor",
+      "category": "HR & Payroll",
+      "domain": "timedoctor.com"
+    },
+    {
+      "rank": 135,
+      "slug": "tilda-publishing",
+      "name": "Tilda Publishing",
+      "category": "AI, Data & Automation",
+      "domain": "tilda.cc"
+    },
+    {
+      "rank": 138,
+      "slug": "flodesk",
+      "name": "Flodesk",
+      "category": "Marketing & Analytics",
+      "domain": "flodesk.com"
+    },
+    {
+      "rank": 153,
+      "slug": "mezmo",
+      "name": "Mezmo",
+      "category": "AI, Data & Automation",
+      "domain": "mezmo.com"
+    },
+    {
+      "rank": 171,
+      "slug": "runway",
+      "name": "Runway",
+      "category": "AI, Data & Automation",
+      "domain": "runway.com"
+    },
+    {
+      "rank": 197,
+      "slug": "sentry",
+      "name": "Sentry",
+      "category": "Healthcare & Clinical",
+      "domain": "sentry.io"
+    },
+    {
+      "rank": 203,
+      "slug": "usersnap",
+      "name": "Usersnap",
+      "category": "Manufacturing & Supply Chain",
+      "domain": "usersnap.com"
+    },
+    {
+      "rank": 208,
+      "slug": "domaintools-threat-intelligence",
+      "name": "DomainTools Threat Intelligence",
+      "category": "AI, Data & Automation",
+      "domain": "domaintools.com"
+    },
+    {
+      "rank": 267,
+      "slug": "loginradius",
+      "name": "LoginRadius",
+      "category": "DevOps & IT/Security",
+      "domain": "loginradius.com"
+    },
+    {
+      "rank": 274,
+      "slug": "alpaca",
+      "name": "Alpaca",
+      "category": "E-Commerce & Retail",
+      "domain": "alpaca.markets"
+    },
+    {
+      "rank": 298,
+      "slug": "fathom",
+      "name": "Fathom",
+      "category": "Collaboration & Productivity",
+      "domain": "fathom.ai"
+    },
+    {
+      "rank": 301,
+      "slug": "messagebird",
+      "name": "MessageBird",
+      "category": "Manufacturing & Supply Chain",
+      "domain": "messagebird.com"
+    },
+    {
+      "rank": 309,
+      "slug": "readwise",
+      "name": "Readwise",
+      "category": "AI, Data & Automation",
+      "domain": "readwise.io"
+    },
+    {
+      "rank": 322,
+      "slug": "clicksign",
+      "name": "Clicksign",
+      "category": "Legal & Compliance",
+      "domain": "clicksign.com"
+    }
+  ],
+  "mcp_granularity_breakdown": {
+    "catalog_167204": {
+      "explicit_mcp_docs_url_domains": 2813,
+      "explicit_mcp_docs_url_pct": 1.68,
+      "stage3_live_mcp_probe_domains": 6073,
+      "stage3_live_mcp_probe_pct": 3.63,
+      "stage6_haiku_official_mcp_domains": 9530,
+      "stage6_haiku_official_mcp_pct": 5.7,
+      "zero_native_mcp_pct_strict_live_probe": 96.37,
+      "zero_native_mcp_pct_broad_haiku": 94.3
+    },
+    "all_506250_discovered_vendors": {
+      "crawl_has_mcp_signal": 10421,
+      "crawl_has_mcp_signal_pct": 2.06,
+      "crawl_has_api_signal": 70224,
+      "crawl_has_api_signal_pct": 13.87,
+      "crawl_has_openapi_signal": 3446,
+      "crawl_has_openapi_signal_pct": 0.68,
+      "crawl_has_oauth_signal": 20350,
+      "crawl_has_oauth_signal_pct": 4.02
+    }
+  },
+  "dataset_version": "2026.12",
+  "publisher": "Lancaster Agentic LLC",
+  "homepage": "https://universalmcp.app",
+  "license": "MIT"
+}
