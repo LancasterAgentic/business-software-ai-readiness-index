@@ -162,7 +162,7 @@ Lancaster Agentic LLC. (2026). 2026 Business Software AI & MCP Readiness Index (
 
 ## Related Open-Source Resources from Lancaster Agentic LLC
 
-- **[Universal MCP (`universalmcp.app`)](https://universalmcp.app)** — 100% free remote MCP gateway connecting Claude, ChatGPT, Cursor & AI agents to 100,000+ business software programs (Read-Only by default, per-person permissions, zero stored data).
+- **[Universal MCP (`universalmcp.app`)](https://universalmcp.app)** — 100% Free remote MCP gateway connecting Claude, ChatGPT, Cursor & AI agents to 100,000+ business software programs ([Security & Trust](https://universalmcp.app/security)) (Read-Only by default, per-person permissions, zero stored data).
 - **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** — Flagship Universal MCP catalog, client configs, and community software requests.
 - **[`LancasterAgentic/awesome-business-ai-prompts`](https://github.com/LancasterAgentic/awesome-business-ai-prompts)** — 144 copy-paste business prompts & 12 installable `SKILL.md` agent skill packs across 12 real-world business roles.
 - **Release Archive:** [`v2026.12`](https://github.com/LancasterAgentic/business-software-ai-readiness-index/releases/tag/v2026.12)
