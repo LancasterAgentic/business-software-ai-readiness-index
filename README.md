@@ -1,5 +1,6 @@
 # 2026 Business Software AI & MCP Readiness Index
 
+[![Connect with Universal MCP](https://universalmcp.app/badge/universal-mcp.svg)](https://universalmcp.app/connect/universal-mcp)
 [![Release](https://img.shields.io/badge/release-v2026.12-302828?style=flat-square)](https://github.com/LancasterAgentic/business-software-ai-readiness-index/releases/tag/v2026.12)
 [![License: MIT](https://img.shields.io/badge/license-MIT-F8A830?style=flat-square)](https://github.com/LancasterAgentic/business-software-ai-readiness-index/blob/main/LICENSE)
 [![Crawled Vendors](https://img.shields.io/badge/crawled_vendors-506%2C250-302828?style=flat-square)](https://github.com/LancasterAgentic/business-software-ai-readiness-index/blob/main/data/census-2026-12.json)
@@ -10,6 +11,8 @@
 > **506,250** crawled B2B software vendors · **167,204** clean deduplicated active software programs · **20** industry vertical scorecards · **19** website languages · **MIT Licensed** open research data by **[Lancaster Agentic LLC](https://universalmcp.app)**.
 
 ---
+
+- **MCP Documentation & Client Setup Guides:** [https://universalmcp.app/docs/mcp](https://universalmcp.app/docs/mcp)
 
 ## Executive Headlines (`v2026.12` — December 2026)
 
